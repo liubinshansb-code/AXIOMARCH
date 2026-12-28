@@ -1,0 +1,1062 @@
+{
+ "cross": {
+  "cut": 1000,
+  "cases": {
+   "cases2": [
+    false,
+    12
+   ],
+   "ifpfal": [
+    true,
+    1
+   ],
+   "ifpid": [
+    true,
+    1
+   ],
+   "3anrev": [
+    true,
+    1
+   ],
+   "anandi3": [
+    true,
+    1
+   ],
+   "simp11": [
+    false,
+    12
+   ],
+   "simp12": [
+    false,
+    12
+   ],
+   "simp32": [
+    false,
+    12
+   ],
+   "simp33": [
+    false,
+    12
+   ],
+   "simpr1l": [
+    true,
+    1
+   ],
+   "simp1rl": [
+    true,
+    1
+   ],
+   "simp2lr": [
+    true,
+    1
+   ],
+   "simp3rl": [
+    true,
+    1
+   ],
+   "simpr12": [
+    true,
+    1
+   ],
+   "simpr13": [
+    true,
+    1
+   ],
+   "simpr33": [
+    true,
+    1
+   ],
+   "simp1l3": [
+    true,
+    1
+   ],
+   "simp2r1": [
+    false,
+    12
+   ],
+   "simp3l2": [
+    false,
+    12
+   ],
+   "simp3r2": [
+    false,
+    12
+   ],
+   "simp11l": [
+    true,
+    1
+   ],
+   "simp11r": [
+    true,
+    1
+   ],
+   "simp13r": [
+    true,
+    1
+   ],
+   "simp31l": [
+    true,
+    1
+   ],
+   "xorneg2": [
+    true,
+    1
+   ],
+   "noror": [
+    false,
+    12
+   ],
+   "norasslem1": [
+    false,
+    12
+   ],
+   "trujust": [
+    true,
+    0
+   ],
+   "tru": [
+    true,
+    1
+   ],
+   "tbtru": [
+    true,
+    1
+   ],
+   "truimtru": [
+    true,
+    1
+   ],
+   "trubifal": [
+    true,
+    1
+   ],
+   "truantru": [
+    true,
+    0
+   ],
+   "falnantru": [
+    true,
+    1
+   ],
+   "hadcoma": [
+    false,
+    12
+   ],
+   "hadnot": [
+    false,
+    12
+   ],
+   "had0": [
+    false,
+    12
+   ],
+   "cadnot": [
+    false,
+    12
+   ],
+   "cad1": [
+    false,
+    12
+   ],
+   "cadtru": [
+    true,
+    4
+   ],
+   "minimp-ax2": [
+    true,
+    0
+   ],
+   "impsingle": [
+    false,
+    12
+   ],
+   "impsingle-ax1": [
+    true,
+    0
+   ],
+   "impsingle-step22": [
+    true,
+    0
+   ],
+   "merlem5": [
+    true,
+    1
+   ],
+   "merlem8": [
+    true,
+    1
+   ],
+   "merlem10": [
+    true,
+    1
+   ],
+   "merlem11": [
+    true,
+    0
+   ],
+   "luk-2": [
+    true,
+    0
+   ],
+   "luklem4": [
+    true,
+    1
+   ],
+   "luklem8": [
+    true,
+    0
+   ],
+   "ax1": [
+    true,
+    0
+   ],
+   "mend-ax3": [
+    true,
+    0
+   ],
+   "mend-ax3OLD": [
+    true,
+    0
+   ],
+   "tbw-bijust": [
+    false,
+    12
+   ],
+   "tbw-negdf": [
+    false,
+    12
+   ],
+   "mercolem3": [
+    true,
+    0
+   ],
+   "re1tbw4": [
+    true,
+    0
+   ],
+   "rb-bijust": [
+    false,
+    12
+   ],
+   "rblem5": [
+    false,
+    12
+   ],
+   "alinexa": [
+    true,
+    1
+   ],
+   "19.26-3an": [
+    false,
+    12
+   ],
+   "19.29": [
+    false,
+    12
+   ],
+   "19.25": [
+    false,
+    12
+   ],
+   "weq": [
+    false,
+    1
+   ],
+   "equcom": [
+    true,
+    1
+   ],
+   "equequ2": [
+    true,
+    1
+   ],
+   "ax13dgen1": [
+    true,
+    1
+   ],
+   "nf5-1": [
+    false,
+    12
+   ],
+   "19.8a": [
+    false,
+    12
+   ],
+   "sp": [
+    false,
+    12
+   ],
+   "19.23t": [
+    false,
+    12
+   ],
+   "nf6": [
+    false,
+    12
+   ],
+   "sbor": [
+    false,
+    12
+   ],
+   "equs5eALT": [
+    false,
+    12
+   ],
+   "sb3b": [
+    false,
+    12
+   ],
+   "sb2": [
+    false,
+    12
+   ],
+   "sb4a": [
+    true,
+    1
+   ],
+   "hbsb2a": [
+    false,
+    12
+   ],
+   "sbequ8": [
+    false,
+    12
+   ]
+  }
+ },
+ "old": {
+  "cut": 1050,
+  "cases": {
+   "ifpdfbiOLD": [
+    true,
+    0
+   ],
+   "anifp": [
+    false,
+    12
+   ],
+   "3anan12": [
+    true,
+    1
+   ],
+   "3anidm": [
+    true,
+    3
+   ],
+   "3ianor": [
+    false,
+    12
+   ],
+   "3simpa": [
+    true,
+    1
+   ],
+   "simpl3": [
+    true,
+    1
+   ],
+   "simp1l": [
+    true,
+    1
+   ],
+   "simp2l": [
+    true,
+    1
+   ],
+   "simpll2": [
+    true,
+    1
+   ],
+   "simpr2l": [
+    true,
+    1
+   ],
+   "simp1lr": [
+    true,
+    1
+   ],
+   "simp3ll": [
+    true,
+    1
+   ],
+   "simp3lr": [
+    true,
+    1
+   ],
+   "simpl31": [
+    true,
+    1
+   ],
+   "simpl32": [
+    true,
+    1
+   ],
+   "simp3l3": [
+    true,
+    1
+   ],
+   "simp23l": [
+    true,
+    1
+   ],
+   "xorneg1": [
+    true,
+    4
+   ],
+   "nornot": [
+    true,
+    3
+   ],
+   "truan": [
+    true,
+    2
+   ],
+   "nbfal": [
+    true,
+    1
+   ],
+   "falimd": [
+    true,
+    1
+   ],
+   "notfal": [
+    true,
+    1
+   ],
+   "truortru": [
+    true,
+    0
+   ],
+   "falnanfal": [
+    true,
+    1
+   ],
+   "hadcomb": [
+    true,
+    4
+   ],
+   "cad0": [
+    false,
+    12
+   ],
+   "minimp-syllsimp": [
+    true,
+    0
+   ],
+   "merlem1": [
+    true,
+    1
+   ],
+   "nic-luk2": [
+    true,
+    0
+   ],
+   "tbwlem3": [
+    true,
+    1
+   ],
+   "tbwlem5": [
+    true,
+    1
+   ],
+   "re1luk2": [
+    true,
+    0
+   ],
+   "re1luk3": [
+    true,
+    0
+   ],
+   "retbwax4": [
+    true,
+    0
+   ],
+   "merco1lem12": [
+    false,
+    12
+   ],
+   "merco1lem16": [
+    true,
+    1
+   ],
+   "mercolem5": [
+    true,
+    1
+   ],
+   "rb-ax3": [
+    true,
+    1
+   ],
+   "re2luk1": [
+    true,
+    0
+   ],
+   "eximal": [
+    false,
+    12
+   ],
+   "alfal": [
+    true,
+    1
+   ],
+   "sylgt": [
+    true,
+    1
+   ],
+   "19.38b": [
+    false,
+    12
+   ],
+   "alexn": [
+    false,
+    12
+   ],
+   "exancom": [
+    true,
+    1
+   ],
+   "19.39": [
+    false,
+    12
+   ],
+   "19.24": [
+    false,
+    12
+   ],
+   "equcomi": [
+    false,
+    12
+   ],
+   "sbtru": [
+    true,
+    1
+   ],
+   "ax13dgen3": [
+    false,
+    12
+   ],
+   "alcom": [
+    true,
+    1
+   ],
+   "2sp": [
+    true,
+    1
+   ],
+   "sbft": [
+    false,
+    12
+   ],
+   "axc7": [
+    false,
+    12
+   ],
+   "axc11r": [
+    false,
+    12
+   ],
+   "equvini": [
+    false,
+    12
+   ],
+   "2ax6elem": [
+    false,
+    12
+   ],
+   "sb1": [
+    false,
+    12
+   ]
+  }
+ },
+ "fresh": {
+  "cut": 2500,
+  "cases": {
+   "mooran1": [
+    false,
+    12
+   ],
+   "eubi": [
+    false,
+    12
+   ],
+   "nfeu1ALT": [
+    false,
+    12
+   ],
+   "eupick": [
+    false,
+    12
+   ],
+   "eupickb": [
+    false,
+    12
+   ],
+   "2moex": [
+    false,
+    12
+   ],
+   "2eumo": [
+    false,
+    12
+   ],
+   "axin2": [
+    true,
+    0
+   ],
+   "ax9ALT": [
+    true,
+    0
+   ],
+   "neirr": [
+    false,
+    12
+   ],
+   "raln": [
+    true,
+    1
+   ],
+   "ralnex": [
+    false,
+    12
+   ],
+   "ralim": [
+    false,
+    12
+   ],
+   "rexanali": [
+    false,
+    12
+   ],
+   "r19.40": [
+    false,
+    12
+   ],
+   "r19.43": [
+    false,
+    12
+   ],
+   "nfra1": [
+    true,
+    1
+   ],
+   "hbra1": [
+    true,
+    1
+   ],
+   "rabrab": [
+    false,
+    12
+   ],
+   "dfv2": [
+    false,
+    12
+   ],
+   "vex": [
+    false,
+    12
+   ],
+   "eqvisset": [
+    true,
+    1
+   ],
+   "rmoim": [
+    false,
+    12
+   ],
+   "dfsbcq": [
+    false,
+    12
+   ],
+   "sbcex": [
+    true,
+    1
+   ],
+   "sbceq2a": [
+    false,
+    12
+   ],
+   "spsbc": [
+    false,
+    12
+   ],
+   "ssid": [
+    false,
+    12
+   ],
+   "eqimss2": [
+    true,
+    1
+   ],
+   "nssne1": [
+    false,
+    12
+   ],
+   "dfpss2": [
+    false,
+    12
+   ],
+   "psseq1": [
+    false,
+    12
+   ],
+   "pssn2lp": [
+    false,
+    12
+   ],
+   "ssnelpss": [
+    false,
+    12
+   ],
+   "ssdifss": [
+    true,
+    1
+   ],
+   "sseqin2": [
+    true,
+    1
+   ],
+   "in31": [
+    true,
+    4
+   ],
+   "ssin": [
+    false,
+    12
+   ],
+   "ssinss1": [
+    true,
+    1
+   ],
+   "ssinss1OLD": [
+    true,
+    0
+   ],
+   "inss": [
+    true,
+    4
+   ],
+   "elun": [
+    false,
+    12
+   ],
+   "nsspssun": [
+    false,
+    12
+   ],
+   "dfnul2": [
+    false,
+    12
+   ],
+   "vn0OLD": [
+    true,
+    0
+   ],
+   "rex0": [
+    false,
+    12
+   ],
+   "pssdifn0": [
+    false,
+    12
+   ],
+   "rabnc": [
+    false,
+    12
+   ],
+   "0in": [
+    true,
+    1
+   ],
+   "0pss": [
+    false,
+    12
+   ],
+   "csbin": [
+    false,
+    12
+   ],
+   "disj3": [
+    false,
+    12
+   ],
+   "ssdisj": [
+    true,
+    1
+   ],
+   "disjpss": [
+    false,
+    12
+   ],
+   "inundif": [
+    false,
+    12
+   ],
+   "iftrueb": [
+    false,
+    12
+   ],
+   "elpwg": [
+    false,
+    12
+   ],
+   "velpw": [
+    true,
+    1
+   ],
+   "pweqALT": [
+    true,
+    0
+   ],
+   "pwunss": [
+    false,
+    12
+   ]
+  }
+ },
+ "holdout": {
+  "cut": 1000,
+  "cases": {
+   "ifptru": [
+    false,
+    12
+   ],
+   "3orrot": [
+    true,
+    1
+   ],
+   "3orcoma": [
+    true,
+    1
+   ],
+   "3anan32OLD": [
+    true,
+    0
+   ],
+   "3an4anass": [
+    false,
+    12
+   ],
+   "3oran": [
+    true,
+    1
+   ],
+   "simpl2": [
+    true,
+    1
+   ],
+   "simpr3": [
+    true,
+    1
+   ],
+   "simp1r": [
+    true,
+    1
+   ],
+   "simp3l": [
+    true,
+    1
+   ],
+   "simp22": [
+    true,
+    1
+   ],
+   "simplr3": [
+    true,
+    1
+   ],
+   "simpl1r": [
+    true,
+    1
+   ],
+   "simp2rr": [
+    true,
+    1
+   ],
+   "simpl13": [
+    true,
+    1
+   ],
+   "simpl33": [
+    true,
+    1
+   ],
+   "simp1r2": [
+    false,
+    12
+   ],
+   "simp2l2": [
+    false,
+    12
+   ],
+   "simp3r3": [
+    true,
+    1
+   ],
+   "simp32r": [
+    true,
+    1
+   ],
+   "simp232": [
+    false,
+    12
+   ],
+   "3mix1": [
+    true,
+    1
+   ],
+   "nanass": [
+    false,
+    12
+   ],
+   "xorneg": [
+    true,
+    5
+   ],
+   "norcom": [
+    false,
+    12
+   ],
+   "trut": [
+    true,
+    1
+   ],
+   "trud": [
+    true,
+    1
+   ],
+   "falim": [
+    true,
+    1
+   ],
+   "falimfal": [
+    true,
+    1
+   ],
+   "falantru": [
+    true,
+    1
+   ],
+   "truxortru": [
+    true,
+    5
+   ],
+   "falxortru": [
+    true,
+    1
+   ],
+   "cadcomb": [
+    false,
+    12
+   ],
+   "cadifp": [
+    true,
+    1
+   ],
+   "minimp-ax1": [
+    true,
+    0
+   ],
+   "impsingle-imim1": [
+    true,
+    0
+   ],
+   "merlem13": [
+    true,
+    1
+   ],
+   "luklem3": [
+    true,
+    1
+   ],
+   "nic-swap": [
+    true,
+    1
+   ],
+   "tbwlem1": [
+    true,
+    0
+   ],
+   "tbwlem2": [
+    false,
+    12
+   ],
+   "merco1lem1": [
+    true,
+    1
+   ],
+   "merco1lem5": [
+    true,
+    2
+   ],
+   "merco1lem14": [
+    true,
+    1
+   ],
+   "rb-ax2": [
+    true,
+    1
+   ],
+   "rblem2": [
+    false,
+    12
+   ],
+   "re2luk3": [
+    true,
+    0
+   ],
+   "nfntht": [
+    true,
+    1
+   ],
+   "19.38a": [
+    false,
+    12
+   ],
+   "exbi": [
+    false,
+    12
+   ],
+   "2exanali": [
+    false,
+    12
+   ],
+   "exsimpl": [
+    false,
+    12
+   ],
+   "19.29r": [
+    false,
+    12
+   ],
+   "19.30": [
+    false,
+    12
+   ],
+   "19.43": [
+    false,
+    12
+   ],
+   "19.43OLD": [
+    true,
+    0
+   ],
+   "19.40": [
+    true,
+    1
+   ],
+   "19.40-2": [
+    false,
+    12
+   ],
+   "19.40b": [
+    false,
+    12
+   ],
+   "albiim": [
+    false,
+    12
+   ]
+  }
+ }
+}

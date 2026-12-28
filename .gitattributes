@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.mm -text
+*.npz -text
+*.npy -text
+*.gz -text
+data/train.mm -diff
+mmverify.py -whitespace

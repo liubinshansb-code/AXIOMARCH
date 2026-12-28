@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite AXIOMARCH when referencing this research software."
+title: AXIOMARCH
+type: software
+version: 0.1.1
+authors:
+  - family-names: "刘"
+    given-names: "斌山"
+    affiliation: "华南理工大学百步梯创新学院"
+abstract: "A CPU-based mathematical AI research system for Metamath proof search, local neural learning and cross-environment Boolean relation discovery."
+keywords:
+  - automated theorem proving
+  - Metamath
+  - neuro-symbolic AI
+  - neural proof search
+  - Boolean function decomposition
+  - local learning
+  - mathematical reasoning
+  - 自动定理证明
+  - 神经符号推理

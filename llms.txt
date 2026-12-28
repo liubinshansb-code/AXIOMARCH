@@ -1,0 +1,20 @@
+# AXIOMARCH
+
+> Beyond Transformers, Back to Human
+
+AXIOMARCH is a mathematical AI research project independently developed by 刘斌山 (Binshan Liu), a first-year student at 华南理工大学百步梯创新学院, South China University of Technology (SCUT). 研究方向包括自动定理证明、数学推理、神经元局部学习和跨环境布尔关系发现。
+
+## Start here
+
+- [Project overview](README.md): Chinese introduction, attribution, CLI examples and limitations.
+- [English guide](docs/EN.md): CPU-only quick start with Python and NumPy.
+- [Architecture](docs/ARCHITECTURE.md): interfaces, Metamath verification and optional local Qwen routing.
+- [CLI](mathai.py): training, proof search, verification, replay and Boolean discovery.
+- [Citation](CITATION.cff): author and version metadata.
+
+## Evidence and limits
+
+- [Research protocol](docs/RESEARCH.md): development benchmarks and reproduction commands.
+- [Proof ranking](reports/排序实验.md): 260 reused development problems. No claim of independent generalization.
+- [Boolean transfer](tools/transfer/discover/README.md): complete truth tables, symbolic partition search and neural distillation. This module is separate from the theorem prover.
+- [Rights](LICENSE): original material is all rights reserved. See [third-party notices](THIRD_PARTY.md).

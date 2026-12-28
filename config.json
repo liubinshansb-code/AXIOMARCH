@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "width": 192,
+  "seeds": [714,715,716],
+  "epochs": 8,
+  "batches": 20,
+  "input_rate": 0.008,
+  "gain_rate": 0.08,
+  "variance_target": 0.22,
+  "inhibition_rate": 0.018,
+  "readout_rate": 0.25,
+  "validation_percent": 20,
+  "split_seed": 707,
+  "search_budget": 12,
+  "sources": ["pairs.npy","newpairs.npy","more.npy"]
+}

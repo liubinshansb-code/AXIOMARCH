@@ -1,0 +1,15942 @@
+[
+ {
+  "statement": "|- ( ( -. ( -. ph /\\ -. ps ) -> ch ) <-> ( ( ph \\/ ps ) -> ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "pm4.57",
+   "imbi1i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "screen",
+   80
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ph ) /\\ ps ) -> -. ( -. ph \\/ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wph",
+   "wph",
+   "wps",
+   "pm3.1",
+   "adantlr"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   80
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ( -. ph /\\ -. ps ) -> ch ) <-> ( ( ph \\/ ps ) -> ch ) ) /\\ ( ( ( ph /\\ ph ) /\\ ps ) -> -. ( -. ph \\/ -. ps ) ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wi",
+   "wb",
+   "wph",
+   "wph",
+   "wa",
+   "wps",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "pm4.57",
+   "imbi1i",
+   "wph",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wph",
+   "wph",
+   "wps",
+   "pm3.1",
+   "adantlr",
+   "pm3.2i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "screen",
+   80
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ps ) -> ( ( -. ph -> ps ) -> ( ps -> ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wps",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wa",
+   "wps",
+   "idd",
+   "ex"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   86
+  ]
+ },
+ {
+  "statement": "|- ( ( ps \\/ ph ) -> ( ( ph -> ps ) -> ps ) )",
+  "proof": [
+   "wps",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wi",
+   "ax-1",
+   "wph",
+   "wps",
+   "pm2.27",
+   "jaoi"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "screen",
+   86
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) -> ( ( -. ph -> ps ) -> ( ps -> ps ) ) ) /\\ ( ( ps \\/ ph ) -> ( ( ph -> ps ) -> ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wps",
+   "wps",
+   "wi",
+   "wi",
+   "wi",
+   "wps",
+   "wph",
+   "wo",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wps",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wa",
+   "wps",
+   "idd",
+   "ex",
+   "wps",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wi",
+   "ax-1",
+   "wph",
+   "wps",
+   "pm2.27",
+   "jaoi",
+   "pm3.2i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   86
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ps ) <-> ( ( ch \\/ ph ) /\\ ( ph /\\ ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wph",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "animorlr",
+   "pm4.71ri"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "screen",
+   90
+  ]
+ },
+ {
+  "statement": "|- ( ( ps /\\ ( ps <-> ( ph \\/ ps ) ) ) -> ( ph -> ps ) )",
+  "proof": [
+   "wps",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wph",
+   "2a1",
+   "imp"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "screen",
+   90
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ps ) <-> ( ( ch \\/ ph ) /\\ ( ph /\\ ps ) ) ) /\\ ( ( ps /\\ ( ps <-> ( ph \\/ ps ) ) ) -> ( ph -> ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wph",
+   "wo",
+   "wph",
+   "wps",
+   "wa",
+   "wa",
+   "wb",
+   "wps",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wph",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "animorlr",
+   "pm4.71ri",
+   "wps",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wph",
+   "2a1",
+   "imp",
+   "pm3.2i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "screen",
+   90
+  ]
+ },
+ {
+  "statement": "|- ( ( ps /\\ -. ( ph -> ps ) ) -> ( ps /\\ ( -. ph -> -. ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wa",
+   "wph",
+   "wps",
+   "wps",
+   "wn",
+   "pm2.5g",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wa",
+   "id",
+   "sylan2"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "screen",
+   93
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ps ) /\\ ph ) <-> ( ( ps \\/ ph ) /\\ ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wph",
+   "wo",
+   "wph",
+   "wph",
+   "wps",
+   "orcom",
+   "anbi1i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   93
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ps /\\ -. ( ph -> ps ) ) -> ( ps /\\ ( -. ph -> -. ps ) ) ) /\\ ( ( ( ph \\/ ps ) /\\ ph ) <-> ( ( ps \\/ ph ) /\\ ph ) ) )",
+  "proof": [
+   "wps",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wa",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wa",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wa",
+   "wps",
+   "wph",
+   "wo",
+   "wph",
+   "wa",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wa",
+   "wph",
+   "wps",
+   "wps",
+   "wn",
+   "pm2.5g",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wa",
+   "id",
+   "sylan2",
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wph",
+   "wo",
+   "wph",
+   "wph",
+   "wps",
+   "orcom",
+   "anbi1i",
+   "pm3.2i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "screen",
+   93
+  ]
+ },
+ {
+  "statement": "|- ( th -> ( -. ps -> ( ( ph <-> ps ) <-> -. ph ) ) )",
+  "proof": [
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wn",
+   "wb",
+   "wi",
+   "wth",
+   "wph",
+   "wps",
+   "bibif",
+   "a1i"
+  ],
+  "slots": [
+   "th",
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "screen",
+   108
+  ]
+ },
+ {
+  "statement": "|- ( ps -> ( ph -> ( ps /\\ ( ph /\\ ps ) ) ) )",
+  "proof": [
+   "wps",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wa",
+   "wps",
+   "wph",
+   "ax-1",
+   "wps",
+   "wph",
+   "pm3.21",
+   "jcad"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "screen",
+   108
+  ]
+ },
+ {
+  "statement": "|- ( ( th -> ( -. ps -> ( ( ph <-> ps ) <-> -. ph ) ) ) /\\ ( ps -> ( ph -> ( ps /\\ ( ph /\\ ps ) ) ) ) )",
+  "proof": [
+   "wth",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wn",
+   "wb",
+   "wi",
+   "wi",
+   "wps",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wa",
+   "wa",
+   "wi",
+   "wi",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wn",
+   "wb",
+   "wi",
+   "wth",
+   "wph",
+   "wps",
+   "bibif",
+   "a1i",
+   "wps",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wa",
+   "wps",
+   "wph",
+   "ax-1",
+   "wps",
+   "wph",
+   "pm3.21",
+   "jcad",
+   "pm3.2i"
+  ],
+  "slots": [
+   "th",
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "screen",
+   108
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ch ) /\\ ( ps /\\ ch ) ) -> ( ph \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wph",
+   "wch",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wch",
+   "animorl",
+   "adantlr"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   111
+  ]
+ },
+ {
+  "statement": "|- ( th -> ( ( ( ( ph /\\ ps ) /\\ ch ) /\\ th ) -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wps",
+   "wi",
+   "wth",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simpllr",
+   "a1i"
+  ],
+  "slots": [
+   "th",
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "screen",
+   111
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph /\\ ch ) /\\ ( ps /\\ ch ) ) -> ( ph \\/ ch ) ) /\\ ( th -> ( ( ( ( ph /\\ ps ) /\\ ch ) /\\ th ) -> ps ) ) )",
+  "proof": [
+   "wph",
+   "wch",
+   "wa",
+   "wps",
+   "wch",
+   "wa",
+   "wa",
+   "wph",
+   "wch",
+   "wo",
+   "wi",
+   "wth",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wps",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wph",
+   "wch",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wch",
+   "animorl",
+   "adantlr",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wps",
+   "wi",
+   "wth",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simpllr",
+   "a1i",
+   "pm3.2i"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps",
+   "th"
+  ],
+  "source": [
+   "screen",
+   111
+  ]
+ },
+ {
+  "statement": "|- ( ch -> ( ( -. ph \\/ ( ph -> ps ) ) -> ( ph -> ps ) ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wo",
+   "wph",
+   "wps",
+   "wi",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.42",
+   "a1i"
+  ],
+  "slots": [
+   "ch",
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   112
+  ]
+ },
+ {
+  "statement": "|- ( th -> ( -. ( ph <-> ps ) <-> ( ph <-> -. ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wb",
+   "wth",
+   "wph",
+   "wps",
+   "xor3",
+   "a1i"
+  ],
+  "slots": [
+   "th",
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   112
+  ]
+ },
+ {
+  "statement": "|- ( th -> ( th /\\ ( -. ( ph <-> ps ) <-> ( ph <-> -. ps ) ) ) )",
+  "proof": [
+   "wth",
+   "wth",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wb",
+   "wth",
+   "id",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wb",
+   "wth",
+   "wph",
+   "wps",
+   "xor3",
+   "a1i",
+   "jca"
+  ],
+  "slots": [
+   "th",
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   112
+  ]
+ },
+ {
+  "statement": "|- ( ( ch -> ( ( -. ph \\/ ( ph -> ps ) ) -> ( ph -> ps ) ) ) /\\ ( th -> ( th /\\ ( -. ( ph <-> ps ) <-> ( ph <-> -. ps ) ) ) ) )",
+  "proof": [
+   "wch",
+   "wph",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wo",
+   "wph",
+   "wps",
+   "wi",
+   "wi",
+   "wi",
+   "wth",
+   "wth",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wb",
+   "wa",
+   "wi",
+   "wph",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wo",
+   "wph",
+   "wps",
+   "wi",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.42",
+   "a1i",
+   "wth",
+   "wth",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wb",
+   "wth",
+   "id",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wb",
+   "wth",
+   "wph",
+   "wps",
+   "xor3",
+   "a1i",
+   "jca",
+   "pm3.2i"
+  ],
+  "slots": [
+   "ch",
+   "ph",
+   "ps",
+   "th"
+  ],
+  "source": [
+   "screen",
+   112
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ph -> ps ) \\/ ( -. ph -> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wch",
+   "wi",
+   "wo",
+   "wph",
+   "wph",
+   "wps",
+   "wch",
+   "pm5.11g",
+   "a1i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "screen",
+   113
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ( ph -> ps ) \\/ ( -. ph -> ch ) ) /\\ ph ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wch",
+   "wi",
+   "wo",
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wch",
+   "wi",
+   "wo",
+   "wph",
+   "wph",
+   "wps",
+   "wch",
+   "pm5.11g",
+   "a1i",
+   "wph",
+   "id",
+   "jca"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "screen",
+   113
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ -. ( ph -> ps ) ) -> ( ch -> ph ) )",
+  "proof": [
+   "wph",
+   "wch",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wch",
+   "ax-1",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.521g2",
+   "jaoi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "screen",
+   113
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ( ( ( ph -> ps ) \\/ ( -. ph -> ch ) ) /\\ ph ) ) /\\ ( ( ph \\/ -. ( ph -> ps ) ) -> ( ch -> ph ) ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wch",
+   "wi",
+   "wo",
+   "wph",
+   "wa",
+   "wi",
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wo",
+   "wch",
+   "wph",
+   "wi",
+   "wi",
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wch",
+   "wi",
+   "wo",
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wch",
+   "wi",
+   "wo",
+   "wph",
+   "wph",
+   "wps",
+   "wch",
+   "pm5.11g",
+   "a1i",
+   "wph",
+   "id",
+   "jca",
+   "wph",
+   "wch",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wch",
+   "ax-1",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.521g2",
+   "jaoi",
+   "pm3.2i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "screen",
+   113
+  ]
+ },
+ {
+  "statement": "|- ( ( ch /\\ ( ph \\/ ps ) ) <-> ( ch /\\ ( ps \\/ ph ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wph",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "orcom",
+   "anbi2i"
+  ],
+  "slots": [
+   "ch",
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   118
+  ]
+ },
+ {
+  "statement": "|- ( ch <-> ( ch /\\ ( -. ( ph /\\ -. ps ) <-> ( -. ph \\/ ps ) ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "pm4.53",
+   "biantru"
+  ],
+  "slots": [
+   "ch",
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   118
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ch /\\ ( ph \\/ ps ) ) <-> ( ch /\\ ( ps \\/ ph ) ) ) /\\ ( ch <-> ( ch /\\ ( -. ( ph /\\ -. ps ) <-> ( -. ph \\/ ps ) ) ) ) )",
+  "proof": [
+   "wch",
+   "wph",
+   "wps",
+   "wo",
+   "wa",
+   "wch",
+   "wps",
+   "wph",
+   "wo",
+   "wa",
+   "wb",
+   "wch",
+   "wch",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wb",
+   "wa",
+   "wb",
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wph",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "orcom",
+   "anbi2i",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "pm4.53",
+   "biantru",
+   "pm3.2i"
+  ],
+  "slots": [
+   "ch",
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   118
+  ]
+ },
+ {
+  "statement": "|- ( -. ps -> ( th -> ( th -> ( ( ph -> ps ) <-> -. ph ) ) ) )",
+  "proof": [
+   "wps",
+   "wn",
+   "wth",
+   "wth",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wb",
+   "wps",
+   "wn",
+   "wth",
+   "wth",
+   "2a1",
+   "wph",
+   "wps",
+   "imnot",
+   "syl8"
+  ],
+  "slots": [
+   "ps",
+   "th",
+   "ph"
+  ],
+  "source": [
+   "screen",
+   120
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ( ( ps /\\ ch ) /\\ th ) ) -> ( ps \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wa",
+   "wps",
+   "wps",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simprll",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "screen",
+   120
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ps -> ( th -> ( th -> ( ( ph -> ps ) <-> -. ph ) ) ) ) /\\ ( ( ph /\\ ( ( ps /\\ ch ) /\\ th ) ) -> ( ps \\/ ps ) ) )",
+  "proof": [
+   "wps",
+   "wn",
+   "wth",
+   "wth",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wb",
+   "wi",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wa",
+   "wps",
+   "wps",
+   "wo",
+   "wi",
+   "wps",
+   "wn",
+   "wth",
+   "wth",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wb",
+   "wps",
+   "wn",
+   "wth",
+   "wth",
+   "2a1",
+   "wph",
+   "wps",
+   "imnot",
+   "syl8",
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wa",
+   "wps",
+   "wps",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simprll",
+   "orcd",
+   "pm3.2i"
+  ],
+  "slots": [
+   "ps",
+   "th",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "screen",
+   120
+  ]
+ },
+ {
+  "statement": "|- -. -. ( ph -> ph )",
+  "proof": [
+   "wph",
+   "wph",
+   "wi",
+   "wn",
+   "wph",
+   "wph",
+   "wi",
+   "wph",
+   "wph",
+   "wi",
+   "wn",
+   "wi",
+   "wph",
+   "bijust0",
+   "wph",
+   "wph",
+   "wi",
+   "wn",
+   "wph",
+   "wph",
+   "wi",
+   "ax-1",
+   "mto"
+  ],
+  "slots": [
+   "ph"
+  ],
+  "source": [
+   "screen",
+   147
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ ph ) -> ( ( ps -> -. ( ph -> -. ps ) ) \\/ ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wi",
+   "wph",
+   "wo",
+   "wph",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wi",
+   "olc",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wi",
+   "olc",
+   "jaoi"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   147
+  ]
+ },
+ {
+  "statement": "|- ( -. -. ( ph -> ph ) /\\ ( ( ph \\/ ph ) -> ( ( ps -> -. ( ph -> -. ps ) ) \\/ ph ) ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wi",
+   "wn",
+   "wn",
+   "wph",
+   "wph",
+   "wo",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wi",
+   "wph",
+   "wo",
+   "wi",
+   "wph",
+   "wph",
+   "wi",
+   "wn",
+   "wph",
+   "wph",
+   "wi",
+   "wph",
+   "wph",
+   "wi",
+   "wn",
+   "wi",
+   "wph",
+   "bijust0",
+   "wph",
+   "wph",
+   "wi",
+   "wn",
+   "wph",
+   "wph",
+   "wi",
+   "ax-1",
+   "mto",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wi",
+   "wph",
+   "wo",
+   "wph",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wi",
+   "olc",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wi",
+   "olc",
+   "jaoi",
+   "pm3.2i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "screen",
+   147
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ph <-> ps ) -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "biimp",
+   "com12"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "more",
+   28
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ph /\\ ph ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wph",
+   "wph",
+   "id",
+   "wph",
+   "id",
+   "jca"
+  ],
+  "slots": [
+   "ph"
+  ],
+  "source": [
+   "generated",
+   110
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ph /\\ ch ) -> ch ) )",
+  "proof": [
+   "wph",
+   "wch",
+   "wa",
+   "wch",
+   "wph",
+   "wch",
+   "wph",
+   "wch",
+   "simpr",
+   "wph",
+   "wch",
+   "idd",
+   "syl5"
+  ],
+  "slots": [
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "more",
+   94
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( ps <-> ( ph /\\ ps ) ) )",
+  "proof": [
+   "wph",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wph",
+   "wch",
+   "simpl",
+   "biantrurd"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   315
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ps ) /\\ ch ) <-> ( ph /\\ ( ch /\\ ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wph",
+   "wch",
+   "wa",
+   "wps",
+   "wa",
+   "wph",
+   "wch",
+   "wps",
+   "wa",
+   "wa",
+   "wph",
+   "wps",
+   "wch",
+   "an32",
+   "wph",
+   "wch",
+   "wps",
+   "anass",
+   "bitri"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "more",
+   105
+  ]
+ },
+ {
+  "statement": "|- ( ps -> ( ( ph /\\ ps ) <-> ph ) )",
+  "proof": [
+   "wps",
+   "wph",
+   "wph",
+   "wps",
+   "wa",
+   "wps",
+   "wph",
+   "iba",
+   "bicomd"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "more",
+   112
+  ]
+ },
+ {
+  "statement": "|- ( ( ps /\\ ( ph /\\ ps ) ) <-> ( ps /\\ ph ) )",
+  "proof": [
+   "wps",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wph",
+   "wph",
+   "wps",
+   "wa",
+   "wps",
+   "wph",
+   "iba",
+   "bicomd",
+   "pm5.32i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "more",
+   112
+  ]
+ },
+ {
+  "statement": "|- ( ( ps /\\ ch ) -> ( ph <-> ( ph /\\ ch ) ) )",
+  "proof": [
+   "wch",
+   "wph",
+   "wph",
+   "wch",
+   "wa",
+   "wb",
+   "wps",
+   "wch",
+   "wph",
+   "iba",
+   "adantl"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "more",
+   114
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( ps <-> ( -. ph \\/ ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "biortn",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   0
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ps <-> ( -. ph \\/ ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "biortn",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   1
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps <-> ( -. ph \\/ ps ) ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wb",
+   "wph",
+   "wps",
+   "biortn",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   3
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph -> ps ) /\\ ch ) -> ( ch -> ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.521g2",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   4
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> ( ( ch -> ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wph",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.521g2",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   5
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ch -> ph ) -> -. -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.521g2",
+   "con3i"
+  ],
+  "slots": [
+   "ch",
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   6
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> -. ( ( ph /\\ ps ) /\\ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wph",
+   "wph",
+   "wps",
+   "wch",
+   "simpll",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   9
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> ph ) -> -. ( -. ph -> -. ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "ax-3",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   10
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph -> -. ps ) -> ( ( ps -> ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "ax-3",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   11
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ph -> -. ps ) /\\ ch ) -> ( ps -> ph ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "ax-3",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   12
+  ]
+ },
+ {
+  "statement": "|- ( -. ps -> -. ( ph /\\ ps ) )",
+  "proof": [
+   "wps",
+   "wn",
+   "wps",
+   "wph",
+   "wps",
+   "wa",
+   "wps",
+   "wn",
+   "id",
+   "wph",
+   "wps",
+   "simpr",
+   "nsyl"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   13
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph -> ps ) -> ps ) -> -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "pm2.62",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   15
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ ps ) -> ( ( ( ph -> ps ) -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.62",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   17
+  ]
+ },
+ {
+  "statement": "|- ( -. ps -> -. ( ( ( ph /\\ ps ) /\\ ch ) /\\ th ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wps",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simpllr",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   18
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph /\\ ps ) /\\ ch ) /\\ th ) -> ( ps \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wps",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simpllr",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   19
+  ]
+ },
+ {
+  "statement": "|- ( ( ps -> ch ) -> ( ( ( ph \\/ ps ) -> ( ch \\/ ph ) ) \\/ ch ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "wo",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.36",
+   "orcd"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   21
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ps -> ch ) /\\ ch ) -> ( ( ph \\/ ps ) -> ( ch \\/ ph ) ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wch",
+   "wa",
+   "wch",
+   "wph",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "animorrl",
+   "a1d"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   23
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph \\/ ps ) -> ( ch \\/ ph ) ) -> -. ( ps -> ch ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "wo",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.36",
+   "wps",
+   "wch",
+   "wi",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   24
+  ]
+ },
+ {
+  "statement": "|- ( -. ps -> -. ( ph /\\ ( ps /\\ ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wa",
+   "wps",
+   "wph",
+   "wps",
+   "wch",
+   "simprl",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   25
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> ( ps \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wa",
+   "wps",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "simprl",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   27
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps \\/ ch ) -> -. ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wps",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "animorrl",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   28
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ps ) -> ( ( ps \\/ ch ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wps",
+   "wch",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "animorrl",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   30
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ( ( ps /\\ ch ) /\\ th ) ) -> ( ch \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wa",
+   "wch",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simprlr",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   31
+  ]
+ },
+ {
+  "statement": "|- ( -. ch -> -. ( ph /\\ ( ( ps /\\ ch ) /\\ th ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wa",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simprlr",
+   "con3i"
+  ],
+  "slots": [
+   "ch",
+   "ph",
+   "ps",
+   "th"
+  ],
+  "source": [
+   "generated",
+   33
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> ( ( ( ph \\/ ps ) -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "orel1",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   34
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ ch ) -> ( ( ph \\/ ps ) -> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "orel1",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   36
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph \\/ ps ) -> ps ) -> -. -. ph )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "orel1",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   37
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph -> -. ps ) -> ch ) -> ( ( ph -> ( ps -> ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "expt",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   38
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ( ph -> -. ps ) -> ch ) /\\ ch ) -> ( ph -> ( ps -> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wch",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wa",
+   "simplr",
+   "exp32"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   39
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ( ps -> ch ) ) -> -. ( -. ( ph -> -. ps ) -> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "expt",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   40
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph \\/ ch ) <-> ( ps \\/ ch ) ) -> -. ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wch",
+   "wo",
+   "wps",
+   "wch",
+   "wo",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wch",
+   "orbi1",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   42
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( ( ( ph \\/ ch ) <-> ( ps \\/ ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wch",
+   "wo",
+   "wps",
+   "wch",
+   "wo",
+   "wb",
+   "wph",
+   "wch",
+   "wo",
+   "wps",
+   "wch",
+   "wo",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "orbi1",
+   "wph",
+   "wch",
+   "wo",
+   "wps",
+   "wch",
+   "wo",
+   "wb",
+   "wch",
+   "orc",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   43
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) /\\ ch ) -> ( ( ph \\/ ch ) <-> ( ps \\/ ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wch",
+   "wch",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wch",
+   "biidd",
+   "orbi12d"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   44
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ch -> ph ) -> ( ch -> ps ) ) -> -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wi",
+   "wch",
+   "wps",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wch",
+   "imim2",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ch",
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   45
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( ( ch -> ph ) -> ( ch -> ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wi",
+   "wch",
+   "wps",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "imim2",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   46
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ps ) -> ( ( ( ch -> ph ) -> ( ch -> ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wi",
+   "wch",
+   "wps",
+   "wi",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "imim2",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   48
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph <-> ps ) /\\ ( ch <-> ps ) ) /\\ ch ) -> ( ph <-> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wps",
+   "wb",
+   "wa",
+   "wph",
+   "wch",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "biantr",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   49
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph <-> ch ) -> -. ( ( ph <-> ps ) /\\ ( ch <-> ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wps",
+   "wb",
+   "wa",
+   "wph",
+   "wch",
+   "wb",
+   "wph",
+   "wps",
+   "wch",
+   "biantr",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   50
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) /\\ ( ch <-> ps ) ) -> ( ( ph <-> ch ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wps",
+   "wb",
+   "wa",
+   "wph",
+   "wch",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "biantr",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   52
+  ]
+ },
+ {
+  "statement": "|- ( ( ps <-> -. ph ) -> ( ph <-> -. ps ) )",
+  "proof": [
+   "wps",
+   "wph",
+   "wn",
+   "wb",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wps",
+   "wph",
+   "con2bi",
+   "biimpi"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   53
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> -. ps ) -> ( ( ps <-> -. ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wps",
+   "wph",
+   "wn",
+   "wb",
+   "wps",
+   "wph",
+   "wn",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "con2bi",
+   "wps",
+   "wph",
+   "wn",
+   "wb",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   55
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> -. ps ) /\\ ch ) -> ( ps <-> -. ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wch",
+   "simpl",
+   "con2bid"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   56
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) /\\ ch ) -> ( ( ch -> ph ) <-> ( ch -> ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wph",
+   "wi",
+   "wch",
+   "wps",
+   "wi",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "imbi2",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   57
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( ( ( ch -> ph ) <-> ( ch -> ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wph",
+   "wi",
+   "wch",
+   "wps",
+   "wi",
+   "wb",
+   "wch",
+   "wph",
+   "wi",
+   "wch",
+   "wps",
+   "wi",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "imbi2",
+   "wch",
+   "wph",
+   "wi",
+   "wch",
+   "wps",
+   "wi",
+   "wb",
+   "wch",
+   "orc",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   58
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ch -> ph ) <-> ( ch -> ps ) ) -> -. ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wph",
+   "wi",
+   "wch",
+   "wps",
+   "wi",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wch",
+   "imbi2",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ch",
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   60
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ph \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "orc",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   61
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ ps ) -> ( ( ps \\/ ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wph",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "pm1.4",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   63
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps \\/ ph ) -> -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wph",
+   "wo",
+   "wph",
+   "wps",
+   "pm1.4",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   64
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ps ) /\\ ch ) -> ( ps \\/ ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wph",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm1.4",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   65
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> ( ( ph /\\ ps ) /\\ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "id",
+   "anasss"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   68
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ( ps \\/ ch ) ) /\\ ch ) -> ( ps \\/ ( ph \\/ ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wps",
+   "wph",
+   "wch",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "pm1.5",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   69
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps \\/ ( ph \\/ ch ) ) -> -. ( ph \\/ ( ps \\/ ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wps",
+   "wph",
+   "wch",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "pm1.5",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   70
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ ( ps \\/ ch ) ) -> ( ( ps \\/ ( ph \\/ ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wps",
+   "wph",
+   "wch",
+   "wo",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm1.5",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   71
+  ]
+ },
+ {
+  "statement": "|- ( ( ps -> ch ) -> ( ( ( ps \\/ ph ) -> ( ph \\/ ch ) ) \\/ ch ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wps",
+   "wph",
+   "wo",
+   "wph",
+   "wch",
+   "wo",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.37",
+   "orcd"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   73
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ps \\/ ph ) -> ( ph \\/ ch ) ) -> -. ( ps -> ch ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wps",
+   "wph",
+   "wo",
+   "wph",
+   "wch",
+   "wo",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.37",
+   "wps",
+   "wch",
+   "wi",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   74
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ps -> ch ) /\\ ch ) -> ( ( ps \\/ ph ) -> ( ph \\/ ch ) ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wch",
+   "wo",
+   "wps",
+   "wph",
+   "wo",
+   "wps",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "animorr",
+   "a1d"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   75
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( ( ph -> ps ) <-> ps ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "pm5.5",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   76
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph -> ps ) <-> ps ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "pm5.5",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   78
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ( ph -> ps ) <-> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "pm5.5",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   79
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph /\\ -. ps ) -> -. -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "iman",
+   "wph",
+   "wps",
+   "wi",
+   "notnot",
+   "sylbir"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   80
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ -. ps ) -> -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "jcn",
+   "imp"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   81
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph -> ps ) /\\ ch ) -> ( ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm4.61",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   83
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph -> -. ps ) -> -. -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wps",
+   "wn",
+   "pm2.5g",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   85
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> ( ( -. ph -> -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wps",
+   "wn",
+   "pm2.5g",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   87
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph \\/ -. ps ) -> -. -. ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "pm3.13",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   88
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph /\\ ps ) /\\ ch ) -> ( -. ph \\/ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm3.13",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   89
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph /\\ ps ) -> ( ( -. ph \\/ -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.13",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   90
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ( ph -> ps ) ) -> ( ( ph -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.43",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   91
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ( ph -> ps ) ) /\\ ch ) -> ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wi",
+   "wch",
+   "simpl",
+   "pm2.43d"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   92
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> -. ( ph -> ( ph -> ps ) ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "pm2.43",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   93
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( ( ps -> ch ) -> ( ph -> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wch",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "simpllr",
+   "exp31"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   94
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ps ) -> ( ( ( ps -> ch ) -> ( ph -> ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wch",
+   "wi",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "imim1",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   95
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ps -> ch ) -> ( ph -> ch ) ) -> -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wch",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wch",
+   "imim1",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   96
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ -. ps ) -> ( -. ( ph \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "pm4.56",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   98
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ph /\\ -. ps ) /\\ ch ) -> -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm4.56",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   99
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> ( -. ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "pm4.56",
+   "biimpri"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   100
+  ]
+ },
+ {
+  "statement": "|- ( -. -. ( ph \\/ ps ) -> -. ( -. ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "notnotr",
+   "wph",
+   "wps",
+   "pm4.57",
+   "sylibr"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   101
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> ( ( ph -> -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wph",
+   "conax1k",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   103
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> -. ps ) -> -. -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wph",
+   "conax1k",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   104
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ps -> ph ) -> ph ) -> -. ( ( ph -> ps ) -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "looinv",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   106
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph -> ps ) -> ps ) /\\ ch ) -> ( ( ps -> ph ) -> ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "looinv",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   107
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) -> ps ) -> ( ( ( ps -> ph ) -> ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "looinv",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   108
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( ph /\\ ph ) )",
+  "proof": [
+   "wph",
+   "wch",
+   "wa",
+   "wph",
+   "wph",
+   "wph",
+   "wch",
+   "simpl",
+   "wph",
+   "wch",
+   "simpl",
+   "jca"
+  ],
+  "slots": [
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   109
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph /\\ ph ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wph",
+   "wph",
+   "wa",
+   "wph",
+   "wn",
+   "wph",
+   "wph",
+   "wph",
+   "wph",
+   "id",
+   "wph",
+   "id",
+   "jca",
+   "wph",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ph"
+  ],
+  "source": [
+   "generated",
+   110
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ph /\\ ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wph",
+   "wa",
+   "wch",
+   "wph",
+   "wph",
+   "wph",
+   "wph",
+   "id",
+   "wph",
+   "id",
+   "jca",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   111
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ -. ps ) -> -. -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "pm2.48",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   112
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> ( ( ph \\/ -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.48",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   114
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph \\/ ps ) /\\ ch ) -> ( ph \\/ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm2.48",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   115
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> -. ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "biimp",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   116
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( ( ph -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "biimp",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "orc",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   119
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ ps ) -> ( ( ( -. ps \\/ ch ) -> ( ph \\/ ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wn",
+   "wch",
+   "wo",
+   "wph",
+   "wch",
+   "wo",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.8",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   120
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( -. ps \\/ ch ) -> ( ph \\/ ch ) ) -> -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wn",
+   "wch",
+   "wo",
+   "wph",
+   "wch",
+   "wo",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.8",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   121
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ps ) /\\ ch ) -> ( ( -. ps \\/ ch ) -> ( ph \\/ ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wa",
+   "wph",
+   "wch",
+   "wo",
+   "wps",
+   "wn",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "animorr",
+   "a1d"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   122
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) /\\ ch ) -> ( ( ch <-> ps ) <-> ( ph <-> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wps",
+   "wb",
+   "wph",
+   "wch",
+   "wb",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "biluk",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   126
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( ( ( ch <-> ps ) <-> ( ph <-> ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wps",
+   "wb",
+   "wph",
+   "wch",
+   "wb",
+   "wb",
+   "wch",
+   "wps",
+   "wb",
+   "wph",
+   "wch",
+   "wb",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "biluk",
+   "wch",
+   "wps",
+   "wb",
+   "wph",
+   "wch",
+   "wb",
+   "wb",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   127
+  ]
+ },
+ {
+  "statement": "|- ( -. -. ( -. ph /\\ -. ps ) -> -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "notnotr",
+   "wph",
+   "wps",
+   "pm4.56",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   129
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ps ) /\\ ch ) -> -. ( -. ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm4.57",
+   "sylibr"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   130
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph /\\ -. ps ) -> ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "oran",
+   "biimpri"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   131
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ps ) /\\ ch ) -> ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wch",
+   "wph",
+   "simpllr",
+   "ex"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   133
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ps ) -> ( ( ph -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.4",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   134
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> -. ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "pm3.4",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   135
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ps \\/ -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wps",
+   "wn",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "exmidd",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   137
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps \\/ -. ps ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "exmidd",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   138
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ps ) -> ( ( ch \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "animorr",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   140
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ch \\/ ps ) -> -. ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "animorr",
+   "con3i"
+  ],
+  "slots": [
+   "ch",
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   141
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph \\/ ps ) \\/ ch ) -> -. ( ph \\/ ( ps \\/ ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.31",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   142
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ ( ps \\/ ch ) ) -> ( ( ( ph \\/ ps ) \\/ ch ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.31",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   143
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> -. -. ph )",
+  "proof": [
+   "wph",
+   "wph",
+   "wn",
+   "wn",
+   "wch",
+   "wph",
+   "notnot",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   144
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( -. -. ph \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wn",
+   "wn",
+   "wch",
+   "wph",
+   "notnot",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   145
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ( ps \\/ ch ) ) -> -. ( ( ph \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.32",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   146
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ps ) \\/ ch ) -> ( ( ph \\/ ( ps \\/ ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.32",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   147
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph \\/ ps ) \\/ ch ) /\\ ch ) -> ( ph \\/ ( ps \\/ ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wo",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wo",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.32",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   148
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> -. ph ) -> -. ( ph -> -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wps",
+   "wph",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "con2",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   149
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> -. ps ) -> ( ( ps -> -. ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wps",
+   "wph",
+   "wn",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "con2",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   150
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> -. ps ) /\\ ch ) -> ( ps -> -. ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wch",
+   "simpl",
+   "con2d"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   151
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> ph ) -> -. ( ( ph -> ps ) -> ( ps -> ph ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "loolin",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   152
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph -> ps ) -> ( ps -> ph ) ) /\\ ch ) -> ( ps -> ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "loolin",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   153
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) -> ( ps -> ph ) ) -> ( ( ps -> ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "loolin",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   154
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph -> -. ps ) /\\ ch ) -> ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm4.63",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   155
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> -. ps ) -> ( ( ph /\\ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "df-an",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "orc",
+   "sylbir"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   156
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ps ) -> -. ( ph -> -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "pm3.2im",
+   "imp"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   157
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph /\\ ps ) -> -. -. ( ph -> -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "imnan",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "notnot",
+   "sylbir"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   158
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) -> ch ) -> ( ( -. ph -> ch ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wi",
+   "wph",
+   "wn",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "jarl",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   159
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph -> ps ) -> ch ) /\\ ch ) -> ( -. ph -> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wch",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "wn",
+   "simplr",
+   "ex"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   160
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph -> ch ) -> -. ( ( ph -> ps ) -> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wi",
+   "wph",
+   "wn",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "jarl",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   162
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( -. ps -> -. ( ph -> ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "jcn",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   163
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ps -> -. ( ph -> ps ) ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "jcn",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   164
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( -. ps -> -. ( ph -> ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "jcn",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   166
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph <-> -. ps ) -> ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "pm5.18",
+   "biimpri"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   169
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( -. ( ph <-> -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wn",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "pm5.18",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wn",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   170
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> -. ( ph \\/ ph ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wo",
+   "wph",
+   "wph",
+   "pm1.2",
+   "con3i"
+  ],
+  "slots": [
+   "ph"
+  ],
+  "source": [
+   "generated",
+   171
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ ph ) -> ( ph \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wch",
+   "wo",
+   "wph",
+   "wph",
+   "wch",
+   "orc",
+   "wph",
+   "wch",
+   "orc",
+   "jaoi"
+  ],
+  "slots": [
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   172
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ph ) /\\ ch ) -> ph )",
+  "proof": [
+   "wph",
+   "wph",
+   "wo",
+   "wph",
+   "wch",
+   "wph",
+   "pm1.2",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   173
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( ( ( ph -> ps ) /\\ ( ps -> ph ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wa",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "dfbi2",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wa",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   174
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) /\\ ch ) -> ( ( ph -> ps ) /\\ ( ps -> ph ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "dfbi2",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   176
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ( ps -> ph ) ) -> ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "impbi",
+   "imp"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   177
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ps ) -> ( ( ( ph \\/ ps ) -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.621",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   178
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( ( ph \\/ ps ) -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "wps",
+   "wph",
+   "wps",
+   "wi",
+   "id",
+   "wch",
+   "wps",
+   "idd",
+   "jaao"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   179
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph \\/ ps ) -> ps ) -> -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "pm2.621",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   180
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> ph ) -> -. -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wph",
+   "pm2.521g",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   181
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph -> ps ) /\\ ch ) -> ( ps -> ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wph",
+   "pm2.521g",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   183
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> ( ( ps -> ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wps",
+   "wph",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wph",
+   "pm2.521g",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   184
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) /\\ ch ) -> ( ( ph -> ch ) <-> ( ps -> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wch",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "imbi1",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   186
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( ( ( ph -> ch ) <-> ( ps -> ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wch",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wb",
+   "wph",
+   "wch",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "imbi1",
+   "wph",
+   "wch",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wb",
+   "wch",
+   "orc",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   187
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph -> ch ) <-> ( ps -> ch ) ) -> -. ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wch",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wch",
+   "imbi1",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   188
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph -> ps ) -> -. -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wps",
+   "pm2.5g",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   189
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph -> ps ) /\\ ch ) -> ( -. ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wps",
+   "pm2.5g",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   190
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> ( ( -. ph -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wps",
+   "pm2.5g",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   191
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph /\\ ( ps /\\ ch ) ) /\\ th ) /\\ ch ) -> ps )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wa",
+   "wps",
+   "wth",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "simprl",
+   "ad2antrr"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   194
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ( ps /\\ ch ) ) /\\ th ) -> ( ps \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wa",
+   "wth",
+   "wa",
+   "wps",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simplrl",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   195
+  ]
+ },
+ {
+  "statement": "|- ( -. ps -> -. ( ( ph /\\ ( ps /\\ ch ) ) /\\ th ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wa",
+   "wth",
+   "wa",
+   "wps",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simplrl",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   196
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) /\\ ch ) -> ( ( ph <-> ch ) -> ( ps <-> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wch",
+   "wb",
+   "wps",
+   "wch",
+   "wb",
+   "wi",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "bitr3",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   197
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph <-> ch ) -> ( ps <-> ch ) ) -> -. ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wch",
+   "wb",
+   "wps",
+   "wch",
+   "wb",
+   "wi",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wch",
+   "bitr3",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   198
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( ( ( ph <-> ch ) -> ( ps <-> ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wch",
+   "wb",
+   "wps",
+   "wch",
+   "wb",
+   "wi",
+   "wph",
+   "wch",
+   "wb",
+   "wps",
+   "wch",
+   "wb",
+   "wi",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "bitr3",
+   "wph",
+   "wch",
+   "wb",
+   "wps",
+   "wch",
+   "wb",
+   "wi",
+   "wch",
+   "orc",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   200
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( -. ph -> ps ) /\\ ch ) -> ( -. ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wn",
+   "wps",
+   "pm4.61",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   201
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ -. ps ) -> -. ( -. ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "jcn",
+   "imp"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   203
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph -> ps ) -> ( ( -. ph /\\ -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wch",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "pm4.61",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   204
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> -. ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wn",
+   "id",
+   "wph",
+   "wps",
+   "simpl",
+   "nsyl"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   205
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps <-> ( ph -> ps ) ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wi",
+   "wb",
+   "wph",
+   "wps",
+   "biimt",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   208
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( ps <-> ( ph -> ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wi",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "biimt",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   209
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ps <-> ( ph -> ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wi",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "biimt",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   210
+  ]
+ },
+ {
+  "statement": "|- ( -. -. ( ph -> ps ) -> -. ( ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "notnotr",
+   "wph",
+   "wps",
+   "iman",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   211
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> ( ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "pm4.61",
+   "biimpi"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   212
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ -. ps ) -> ( -. ( ph -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "annim",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   214
+  ]
+ },
+ {
+  "statement": "|- ( ( ps -> ch ) -> ( ( ( ps \\/ ph ) -> ( ch \\/ ph ) ) \\/ ch ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wps",
+   "wph",
+   "wo",
+   "wch",
+   "wph",
+   "wo",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.38",
+   "orcd"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   216
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ps -> ch ) /\\ ch ) -> ( ( ps \\/ ph ) -> ( ch \\/ ph ) ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wch",
+   "wa",
+   "wch",
+   "wph",
+   "wo",
+   "wps",
+   "wph",
+   "wo",
+   "wps",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "animorrl",
+   "a1d"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   217
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ps \\/ ph ) -> ( ch \\/ ph ) ) -> -. ( ps -> ch ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wps",
+   "wph",
+   "wo",
+   "wch",
+   "wph",
+   "wo",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.38",
+   "wps",
+   "wch",
+   "wi",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   218
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ph \\/ ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wph",
+   "wo",
+   "wch",
+   "wph",
+   "wph",
+   "orc",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   219
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph <-> ps ) -> ( -. ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "nbbn",
+   "biimpri"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   220
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ph <-> ps ) /\\ ch ) -> -. ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "nbbn",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   221
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph <-> ps ) -> ( -. ( ph <-> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "nbbn",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   223
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ( ps /\\ ( ch /\\ th ) ) ) -> ( th \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "wa",
+   "wa",
+   "wa",
+   "wth",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simprrr",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   224
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ( ps /\\ ( ch /\\ th ) ) ) /\\ ch ) -> th )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "wa",
+   "wa",
+   "wa",
+   "wth",
+   "wch",
+   "wth",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simprrr",
+   "wth",
+   "wch",
+   "simpl",
+   "sylan"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   226
+  ]
+ },
+ {
+  "statement": "|- ( -. th -> -. ( ph /\\ ( ps /\\ ( ch /\\ th ) ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "wa",
+   "wa",
+   "wa",
+   "wth",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simprrr",
+   "con3i"
+  ],
+  "slots": [
+   "th",
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   227
+  ]
+ },
+ {
+  "statement": "|- ( -. -. ps -> -. -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wps",
+   "wps",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "pm2.46",
+   "wps",
+   "notnotr",
+   "nsyl3"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   228
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph \\/ ps ) /\\ ch ) -> -. ps )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm2.46",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   229
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> ( -. ps \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wps",
+   "wn",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.46",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   231
+  ]
+ },
+ {
+  "statement": "|- ( ( ps <-> ( ph \\/ ps ) ) -> ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wps",
+   "wph",
+   "wps",
+   "orc",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "biimpr",
+   "syl5"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   234
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( ps <-> ( ph \\/ ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm4.72",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   235
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph <-> ( ph \\/ ps ) ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wph",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wph",
+   "wps",
+   "biort",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   236
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ph <-> ( ph \\/ ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "biort",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   238
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( ph <-> ( ph \\/ ps ) ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "biort",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   239
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph /\\ -. ps ) /\\ ch ) -> ( -. ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm4.53",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   240
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph \\/ ps ) -> -. -. ( ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "pm4.52",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "notnot",
+   "sylbir"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   241
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph /\\ -. ps ) -> ( ( -. ph \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "pm4.53",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   242
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph \\/ ps ) -> -. ( ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "pm4.53",
+   "biimpri"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   243
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph \\/ ps ) -> ( ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "pm4.52",
+   "biimpri"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   244
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ -. ps ) -> ( -. ( -. ph \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "pm4.52",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   245
+  ]
+ },
+ {
+  "statement": "|- ( -. -. ( -. ph \\/ ps ) -> -. ( ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wn",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "notnotr",
+   "wph",
+   "wps",
+   "pm4.53",
+   "sylibr"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   246
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ -. ps ) /\\ ch ) -> -. ( -. ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm4.52",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   247
+  ]
+ },
+ {
+  "statement": "|- ( -. ch -> -. ( ( ph /\\ ( ps /\\ ch ) ) /\\ th ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wa",
+   "wth",
+   "wa",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simplrr",
+   "con3i"
+  ],
+  "slots": [
+   "ch",
+   "ph",
+   "ps",
+   "th"
+  ],
+  "source": [
+   "generated",
+   248
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ( ps /\\ ch ) ) /\\ th ) -> ( ch \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wa",
+   "wth",
+   "wa",
+   "wch",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simplrr",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   249
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph -> ps ) -> -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "pm2.53",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   251
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ps ) /\\ ch ) -> ( -. ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm2.53",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   252
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ ps ) -> ( ( -. ph -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.53",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   253
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ps ) -> ( ( ( ph -> -. ps ) -> -. ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wn",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.65",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   254
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph -> -. ps ) -> -. ph ) -> -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "pm2.65",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   255
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> -. ps ) -> -. ph ) -> ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wn",
+   "wi",
+   "wph",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "con2",
+   "wph",
+   "wps",
+   "simprim",
+   "syl6"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   256
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( ( ph -> -. ps ) -> -. ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wn",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "pm2.65",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wn",
+   "wi",
+   "wch",
+   "simpl",
+   "sylan"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   257
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) /\\ ch ) -> -. ( ( ph -> ps ) -> -. ( ps -> ph ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wn",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "dfbi1",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   258
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph -> ps ) -> -. ( ps -> ph ) ) -> ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wn",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wn",
+   "simplim",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "simprim",
+   "impbid"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   259
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( -. ( ( ph -> ps ) -> -. ( ps -> ph ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wn",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "dfbi1",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   260
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ps ) -> ( ( ps /\\ ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wps",
+   "wph",
+   "wa",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.22",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   262
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps /\\ ph ) -> -. ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wps",
+   "wph",
+   "wa",
+   "wph",
+   "wps",
+   "pm3.22",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   263
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ps ) /\\ ch ) -> ( ps /\\ ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wps",
+   "wph",
+   "wph",
+   "wps",
+   "wch",
+   "simplr",
+   "wph",
+   "wps",
+   "wch",
+   "simpll",
+   "jca"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   264
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph \\/ -. ps ) -> ( ( ph /\\ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.11",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   265
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph /\\ ps ) -> -. -. ( -. ph \\/ -. ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "pm3.11",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   266
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( -. ph \\/ -. ps ) /\\ ch ) -> ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "anor",
+   "sylibr"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   267
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph /\\ ps ) -> ( ph -> -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "pm3.13",
+   "wph",
+   "wps",
+   "wn",
+   "imor",
+   "sylibr"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   268
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> -. ps ) /\\ ch ) -> -. ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "imnan",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   269
+  ]
+ },
+ {
+  "statement": "|- ( -. -. ( ph /\\ ps ) -> -. ( ph -> -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wa",
+   "notnotr",
+   "wph",
+   "wps",
+   "pm4.63",
+   "sylibr"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   270
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> -. ps ) -> ( -. ( ph /\\ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "imnan",
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   271
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ph \\/ ps ) -> ps ) -> ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wps",
+   "pm2.67-2",
+   "orrd"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   272
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ ps ) -> ( ( ( -. ph \\/ ps ) -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.63",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   273
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( -. ph \\/ ps ) -> ps ) -> -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "pm2.63",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   274
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ps ) /\\ ch ) -> ( ( -. ph \\/ ps ) -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm2.63",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   275
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps <-> ps ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "biidd",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   276
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ps <-> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wps",
+   "wb",
+   "wps",
+   "wps",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "biidd",
+   "wps",
+   "wps",
+   "wb",
+   "wch",
+   "orc",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   278
+  ]
+ },
+ {
+  "statement": "|- ( -. -. ( ph /\\ ps ) -> -. ( -. ph \\/ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wa",
+   "notnotr",
+   "wph",
+   "wps",
+   "pm3.1",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   279
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph \\/ -. ps ) -> ( -. ( ph /\\ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.14",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   280
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ph \\/ -. ps ) /\\ ch ) -> -. ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wch",
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "pm3.14",
+   "wph",
+   "wps",
+   "wa",
+   "wn",
+   "wch",
+   "simpl",
+   "sylan"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   281
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ( ph \\/ ps ) ) /\\ ch ) -> ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wo",
+   "wo",
+   "wch",
+   "wa",
+   "wph",
+   "wph",
+   "wps",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wph",
+   "wps",
+   "wo",
+   "wo",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm2.4",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   282
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ ( ph \\/ ps ) ) -> ( ( ph \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.4",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   283
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> -. ( ph \\/ ( ph \\/ ps ) ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "pm2.4",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   284
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> -. ph ) -> ( -. ph \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wn",
+   "wi",
+   "wph",
+   "wn",
+   "wch",
+   "wph",
+   "pm2.01",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   285
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> -. ph ) /\\ ch ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wph",
+   "wn",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wph",
+   "wph",
+   "wn",
+   "wi",
+   "wch",
+   "simpl",
+   "pm2.01d"
+  ],
+  "slots": [
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   286
+  ]
+ },
+ {
+  "statement": "|- ( -. -. ph -> -. ( ph -> -. ph ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wn",
+   "wi",
+   "wph",
+   "wn",
+   "wph",
+   "pm2.01",
+   "con3i"
+  ],
+  "slots": [
+   "ph"
+  ],
+  "source": [
+   "generated",
+   287
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ps -> ph ) -> -. ( -. ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wps",
+   "wn",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "con1",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   288
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ph -> ps ) /\\ ch ) -> ( -. ps -> ph ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wps",
+   "wn",
+   "wph",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "con1",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   289
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph -> ps ) -> ( ( -. ps -> ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wps",
+   "wn",
+   "wph",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "con1",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   290
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ps ) -> ( ( ph /\\ ps ) /\\ ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wph",
+   "wps",
+   "wa",
+   "id",
+   "wph",
+   "wps",
+   "simpl",
+   "jca"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   291
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph /\\ ps ) -> -. ( ( ph /\\ ps ) /\\ ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wa",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "simpl",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   292
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps <-> ( ph \\/ ps ) ) -> -. -. ph )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wph",
+   "wps",
+   "biorf",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   294
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ ch ) -> ( ps <-> ( ph \\/ ps ) ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wph",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "biorf",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   295
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> ( ( ps <-> ( ph \\/ ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "biorf",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   296
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ps \\/ ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "olc",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   297
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> ps ) -> -. ( ph -> ph ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wi",
+   "wn",
+   "wps",
+   "wps",
+   "wi",
+   "wph",
+   "wph",
+   "wi",
+   "wn",
+   "wn",
+   "wps",
+   "idd",
+   "con1i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   299
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ph ) -> ( ( ps -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wi",
+   "wps",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wph",
+   "wi",
+   "wps",
+   "idd",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   300
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( ( ph /\\ ch ) -> ( ps /\\ ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wch",
+   "wch",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wch",
+   "idd",
+   "anim12d"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   302
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ps ) -> ( ( ( ph /\\ ch ) -> ( ps /\\ ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wch",
+   "wa",
+   "wps",
+   "wch",
+   "wa",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm3.45",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   303
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph /\\ ch ) -> ( ps /\\ ch ) ) -> -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wch",
+   "wa",
+   "wps",
+   "wch",
+   "wa",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wch",
+   "pm3.45",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   304
+  ]
+ },
+ {
+  "statement": "|- ( -. -. ( -. ph \\/ -. ps ) -> -. ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wn",
+   "id",
+   "wph",
+   "wps",
+   "pm3.1",
+   "nsyl"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   305
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ps ) /\\ ch ) -> -. ( -. ph \\/ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wch",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "pm3.1",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wch",
+   "simpl",
+   "sylan"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   306
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ps ) -> ( -. ( -. ph \\/ -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.1",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   307
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph -> ps ) /\\ ch ) -> ( ch -> -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "conax1k",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   309
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ch -> -. ps ) -> -. -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "conax1k",
+   "con3i"
+  ],
+  "slots": [
+   "ch",
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   310
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> ( ( ch -> -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wps",
+   "wn",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "conax1k",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   311
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ps <-> ( ph /\\ ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wa",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "ibar",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   313
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps <-> ( ph /\\ ps ) ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wa",
+   "wb",
+   "wph",
+   "wps",
+   "ibar",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   314
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> ( ( -. ps <-> ( ph <-> ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "nbn2",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   316
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ps <-> ( ph <-> ps ) ) -> -. -. ph )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wb",
+   "wph",
+   "wps",
+   "nbn2",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   317
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ ch ) -> ( -. ps <-> ( ph <-> ps ) ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wb",
+   "wph",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "nbn2",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   319
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph -> ps ) -> ps ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "pm2.27",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   320
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( ( ph -> ps ) -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wch",
+   "wa",
+   "wps",
+   "wph",
+   "wch",
+   "wps",
+   "pm3.41",
+   "com12"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   321
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ( ph -> ps ) -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.27",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   322
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph /\\ ps ) -> ch ) /\\ ch ) -> ( ph -> ( ps -> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wch",
+   "wa",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.2",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wch",
+   "simpl",
+   "syl9r"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   324
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ( ps -> ch ) ) -> -. ( ( ph /\\ ps ) -> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "pm3.3",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   325
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ps ) -> ch ) -> ( ( ph -> ( ps -> ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm3.3",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   326
+  ]
+ },
+ {
+  "statement": "|- ( -. ch -> -. ( ph /\\ ( ps /\\ ( ch /\\ th ) ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "wa",
+   "wa",
+   "wa",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simprrl",
+   "con3i"
+  ],
+  "slots": [
+   "ch",
+   "ph",
+   "ps",
+   "th"
+  ],
+  "source": [
+   "generated",
+   327
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ( ps /\\ ( ch /\\ th ) ) ) -> ( ch \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "wa",
+   "wa",
+   "wa",
+   "wch",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simprrl",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   328
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ ch ) -> ( -. ps <-> ( ps -> ph ) ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wps",
+   "wph",
+   "wi",
+   "wb",
+   "wph",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "mtt",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   330
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ps <-> ( ps -> ph ) ) -> -. -. ph )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wps",
+   "wph",
+   "wi",
+   "wb",
+   "wph",
+   "wps",
+   "mtt",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   331
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> ( ( -. ps <-> ( ps -> ph ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wps",
+   "wph",
+   "wi",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "mtt",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   333
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> ( ( ch /\\ ( ps /\\ ph ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wch",
+   "wps",
+   "wph",
+   "wa",
+   "wa",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wch",
+   "wps",
+   "wph",
+   "wa",
+   "wa",
+   "animorr",
+   "anasss"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   334
+  ]
+ },
+ {
+  "statement": "|- ( ( ch /\\ ( ps /\\ ph ) ) -> ( ph /\\ ( ps /\\ ch ) ) )",
+  "proof": [
+   "wch",
+   "wps",
+   "wph",
+   "wa",
+   "wa",
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wa",
+   "wch",
+   "wps",
+   "wph",
+   "an13",
+   "biimpi"
+  ],
+  "slots": [
+   "ch",
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   336
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph -> ps ) -> ps ) -> -. ( -. ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "pm2.6",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   338
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph -> ps ) -> ( ( ( ph -> ps ) -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.6",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   340
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) /\\ ch ) -> ( ( ph -> ps ) <-> ( ps -> ph ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "impimprbi",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   342
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( ( ( ph -> ps ) <-> ( ps -> ph ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "impimprbi",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wb",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   344
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ( ps -> ch ) ) -> ( ( -. ( ph -> -. ps ) -> ch ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "impt",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   345
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ( ph -> -. ps ) -> ch ) -> -. ( ph -> ( ps -> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "impt",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   346
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ( ps -> ch ) ) /\\ ch ) -> ( -. ( ph -> -. ps ) -> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "simplr",
+   "ex"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   347
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> -. ( ( ph -> ps ) -> ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wi",
+   "wph",
+   "wph",
+   "wps",
+   "peirce",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   348
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) -> ph ) -> ( ph \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wi",
+   "wph",
+   "wch",
+   "wph",
+   "wps",
+   "peirce",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   349
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph -> ps ) -> ph ) /\\ ch ) -> ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wi",
+   "wph",
+   "wch",
+   "wph",
+   "wps",
+   "peirce",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   350
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( ph -> ( ph /\\ ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wph",
+   "wps",
+   "wa",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "ancl",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   351
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ps ) -> ( ( ph -> ( ph /\\ ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wph",
+   "wps",
+   "wa",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "ancl",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   352
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ( ph /\\ ps ) ) -> ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wps",
+   "wph",
+   "wph",
+   "wps",
+   "simpr",
+   "imim2i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   353
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ( ph /\\ ps ) ) -> -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wph",
+   "wps",
+   "wa",
+   "wi",
+   "wph",
+   "wps",
+   "ancl",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   354
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ( ps -> ch ) ) /\\ ch ) -> ( ( ph /\\ ps ) -> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wa",
+   "simplr",
+   "ex"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   355
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ( ps -> ch ) ) -> ( ( ( ph /\\ ps ) -> ch ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm3.31",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   356
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph /\\ ps ) -> ch ) -> -. ( ph -> ( ps -> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "pm3.31",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   357
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph -> ps ) <-> -. ph ) -> -. -. ps )",
+  "proof": [
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wb",
+   "wph",
+   "wps",
+   "imnot",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   359
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ps /\\ ch ) -> ( ( ph -> ps ) <-> -. ph ) )",
+  "proof": [
+   "wps",
+   "wn",
+   "wch",
+   "wa",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wb",
+   "wps",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "imnot",
+   "syl"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   360
+  ]
+ },
+ {
+  "statement": "|- ( -. ps -> ( ( ( ph -> ps ) <-> -. ph ) \\/ ch ) )",
+  "proof": [
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "imnot",
+   "orcd"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   361
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) <-> ch ) -> ( ( ph -> ( ps <-> ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wb",
+   "wph",
+   "wps",
+   "wch",
+   "wb",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "imbibi",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   362
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph -> ps ) <-> ch ) /\\ ch ) -> ( ph -> ( ps <-> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wb",
+   "wph",
+   "wps",
+   "wch",
+   "wb",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "imbibi",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   363
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ( ps <-> ch ) ) -> -. ( ( ph -> ps ) <-> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wb",
+   "wph",
+   "wps",
+   "wch",
+   "wb",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "imbibi",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   364
+  ]
+ },
+ {
+  "statement": "|- ( ( ps /\\ ( ph /\\ ch ) ) -> ( ( ph /\\ ps ) /\\ ch ) )",
+  "proof": [
+   "wps",
+   "wph",
+   "wch",
+   "wa",
+   "wa",
+   "wps",
+   "wph",
+   "wch",
+   "wa",
+   "wa",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wps",
+   "wph",
+   "wch",
+   "wa",
+   "wa",
+   "id",
+   "wph",
+   "wps",
+   "wch",
+   "an21",
+   "sylibr"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   367
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) /\\ ch ) -> ( ps -> ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "biimpr",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   369
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> ph ) -> -. ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "biimpr",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   370
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( ( ps -> ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wps",
+   "wph",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "biimpr",
+   "wps",
+   "wph",
+   "wi",
+   "wch",
+   "orc",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   372
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph /\\ ps ) /\\ ( ch /\\ th ) ) /\\ ch ) -> ( ph /\\ th ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wth",
+   "wa",
+   "wa",
+   "wch",
+   "wa",
+   "wph",
+   "wth",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "wa",
+   "wch",
+   "simplll",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wth",
+   "wch",
+   "simplrr",
+   "jca"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   373
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ps ) /\\ ( ch /\\ th ) ) -> ( ( ph /\\ th ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wth",
+   "wa",
+   "wa",
+   "wph",
+   "wth",
+   "wa",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "an3",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   374
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph /\\ th ) -> -. ( ( ph /\\ ps ) /\\ ( ch /\\ th ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wth",
+   "wa",
+   "wa",
+   "wph",
+   "wth",
+   "wa",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "an3",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "th",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   375
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> -. -. ph )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "pm2.21",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   377
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ ch ) -> ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.21",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   379
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> ( ( ph -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.21",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   380
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ( ph /\\ ps ) /\\ ch ) /\\ th ) /\\ ta ) -> ( ph \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wta",
+   "wa",
+   "wph",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "wta",
+   "simp-4l",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th",
+   "ta"
+  ],
+  "source": [
+   "generated",
+   382
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> -. ( ( ( ( ph /\\ ps ) /\\ ch ) /\\ th ) /\\ ta ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wta",
+   "wa",
+   "wph",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "wta",
+   "simp-4l",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th",
+   "ta"
+  ],
+  "source": [
+   "generated",
+   383
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> -. ( ph /\\ ph ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wph",
+   "wph",
+   "wn",
+   "id",
+   "intnanrd"
+  ],
+  "slots": [
+   "ph"
+  ],
+  "source": [
+   "generated",
+   384
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> ps ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "idd",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   387
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ps -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "idd",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   388
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph -> ph ) -> ( ph \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wi",
+   "wph",
+   "wch",
+   "wph",
+   "pm2.18",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   389
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ph -> ph ) /\\ ch ) -> ph )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wi",
+   "wph",
+   "wch",
+   "wph",
+   "pm2.18",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   390
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> -. ( -. ph -> ph ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wi",
+   "wph",
+   "wph",
+   "pm2.18",
+   "con3i"
+  ],
+  "slots": [
+   "ph"
+  ],
+  "source": [
+   "generated",
+   391
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( ps -> -. ( ph -> -. ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.2im",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   392
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> -. ( ph -> -. ps ) ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "pm3.2im",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   393
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ps -> -. ( ph -> -. ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.2im",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   395
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ -. ps ) -> -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "pm4.56",
+   "biimpi"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   396
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> ( ( -. ph /\\ -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "pm4.56",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wch",
+   "orc",
+   "sylbir"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   397
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph /\\ -. ps ) -> -. -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "oran",
+   "wph",
+   "wps",
+   "wo",
+   "notnot",
+   "sylbir"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   398
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph \\/ ps ) /\\ ch ) -> ( -. ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm4.56",
+   "sylibr"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   399
+  ]
+ },
+ {
+  "statement": "|- ( -. ps -> -. ( ( ph /\\ ps ) /\\ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wps",
+   "wph",
+   "wps",
+   "wch",
+   "simplr",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   400
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> ( ( ( ps \\/ ph ) -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wph",
+   "wo",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "orel2",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   402
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ps \\/ ph ) -> ps ) -> -. -. ph )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wph",
+   "wo",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "orel2",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   403
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ ch ) -> ( ( ps \\/ ph ) -> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wph",
+   "wo",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "orel2",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   405
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( -. ps -> -. ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "con3d"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   406
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ps -> -. ph ) -> -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wn",
+   "wph",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "con3",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   407
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ps ) -> ( ( -. ps -> -. ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wn",
+   "wph",
+   "wn",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "con3",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   408
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph \\/ ps ) /\\ ch ) -> ( -. ph \\/ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm2.49",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   409
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph \\/ -. ps ) -> -. -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "pm2.49",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   410
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> ( ( -. ph \\/ -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.49",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   412
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> -. -. ( -. ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "pm4.56",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "notnot",
+   "sylbir"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   413
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph /\\ -. ps ) -> ( ( ph \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "oran",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "orc",
+   "sylbir"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   414
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ ps ) -> -. ( -. ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "pm4.57",
+   "biimpri"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   415
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( -. ph /\\ -. ps ) /\\ ch ) -> ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm4.57",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   416
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ( ps -> ch ) ) -> ( ( ps -> ( ph -> ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wps",
+   "wph",
+   "wch",
+   "wi",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.04",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   417
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> ( ph -> ch ) ) -> -. ( ph -> ( ps -> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wps",
+   "wph",
+   "wch",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.04",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   418
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ( ps -> ch ) ) /\\ ch ) -> ( ps -> ( ph -> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wch",
+   "wa",
+   "wps",
+   "wph",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wch",
+   "wps",
+   "wph",
+   "wa",
+   "simplr",
+   "exp32"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   419
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ ch ) -> ( -. ps -> ( ph <-> ps ) ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wi",
+   "wph",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm5.21im",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   420
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ps -> ( ph <-> ps ) ) -> -. -. ph )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wi",
+   "wph",
+   "wps",
+   "pm5.21im",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   422
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> ( ( -. ps -> ( ph <-> ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm5.21im",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   423
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ph /\\ -. ps ) /\\ ch ) -> ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "pm5.21",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   424
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph <-> ps ) -> -. ( -. ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "pm5.21",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   426
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ -. ps ) -> ( ( ph <-> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "pm5.21",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   427
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> -. ( ( ph \\/ ch ) -> ps ) )",
+  "proof": [
+   "wph",
+   "wch",
+   "wo",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.67-2",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   430
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ch ) -> ps ) -> ( ( ph -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wch",
+   "wo",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.67-2",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   431
+  ]
+ },
+ {
+  "statement": "|- ( ( ps \\/ ( ph \\/ ps ) ) -> ( ( ph \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.41",
+   "orcd"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   432
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> -. ( ps \\/ ( ph \\/ ps ) ) )",
+  "proof": [
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "pm2.41",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   433
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ps \\/ ( ph \\/ ps ) ) /\\ ch ) -> ( ph \\/ ps ) )",
+  "proof": [
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wo",
+   "wch",
+   "wa",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wph",
+   "wps",
+   "wo",
+   "wo",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm2.41",
+   "syl"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   434
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ( ph /\\ ps ) /\\ ch ) /\\ th ) /\\ ta ) -> ( ps \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wta",
+   "wa",
+   "wps",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "wta",
+   "simp-4r",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th",
+   "ta"
+  ],
+  "source": [
+   "generated",
+   435
+  ]
+ },
+ {
+  "statement": "|- ( -. ps -> -. ( ( ( ( ph /\\ ps ) /\\ ch ) /\\ th ) /\\ ta ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wta",
+   "wa",
+   "wps",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "wta",
+   "simp-4r",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch",
+   "th",
+   "ta"
+  ],
+  "source": [
+   "generated",
+   436
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ ps ) -> -. ( -. ph -> -. ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "pm3.2im",
+   "imp"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   438
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( -. ph -> -. ps ) /\\ ch ) -> ( -. ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wn",
+   "wps",
+   "pm4.63",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   439
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph -> -. ps ) -> ( ( -. ph /\\ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wch",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "pm4.63",
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   440
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ( ( ps /\\ ch ) /\\ th ) ) /\\ ch ) -> ps )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wa",
+   "wps",
+   "wch",
+   "wps",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simprll",
+   "wps",
+   "wch",
+   "simpl",
+   "sylan"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   442
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ( ( ps /\\ ch ) /\\ th ) ) -> ( ps \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wa",
+   "wps",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simprll",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   443
+  ]
+ },
+ {
+  "statement": "|- ( -. ps -> -. ( ph /\\ ( ( ps /\\ ch ) /\\ th ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wth",
+   "wa",
+   "wa",
+   "wps",
+   "wph",
+   "wps",
+   "wch",
+   "wth",
+   "simprll",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch",
+   "th"
+  ],
+  "source": [
+   "generated",
+   445
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> -. ( ph /\\ -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "iman",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   447
+  ]
+ },
+ {
+  "statement": "|- ( -. -. ( ph /\\ -. ps ) -> -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wa",
+   "notnotr",
+   "wph",
+   "wps",
+   "annim",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   449
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( ps -> ( ph <-> ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wb",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm5.1im",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   450
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> ( ph <-> ps ) ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wb",
+   "wi",
+   "wph",
+   "wps",
+   "pm5.1im",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   451
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ps -> ( ph <-> ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wb",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm5.1im",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   453
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( -. ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "imor",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   454
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph \\/ ps ) -> ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wps",
+   "pm2.21",
+   "wps",
+   "wph",
+   "ax-1",
+   "jaoi"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   457
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph <-> ps ) /\\ ch ) -> ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "nbior",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   458
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph <-> ps ) -> ( ( ph \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "nbior",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   459
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> -. -. ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "nbior",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   461
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> -. ( ps /\\ ch ) ) -> ( ( ( ph /\\ ps ) -> -. ch ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wn",
+   "wi",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "nan",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wn",
+   "wi",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   464
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ps ) -> -. ch ) -> ( ph -> -. ( ps /\\ ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wn",
+   "wi",
+   "wps",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "pm4.15",
+   "wps",
+   "wch",
+   "wa",
+   "wph",
+   "con2",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   465
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph <-> ps ) <-> ch ) /\\ ch ) -> ( ph <-> ( ps <-> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wb",
+   "wph",
+   "wps",
+   "wch",
+   "wb",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "biass",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   468
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) <-> ch ) -> ( ( ph <-> ( ps <-> ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wb",
+   "wph",
+   "wps",
+   "wch",
+   "wb",
+   "wb",
+   "wph",
+   "wps",
+   "wch",
+   "wb",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "biass",
+   "wph",
+   "wps",
+   "wch",
+   "wb",
+   "wb",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   469
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ch /\\ ( ph -> ps ) ) /\\ ch ) -> ( ph -> ( ch /\\ ps ) ) )",
+  "proof": [
+   "wch",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wch",
+   "wa",
+   "wch",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wph",
+   "wch",
+   "wps",
+   "wa",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "pm5.31r",
+   "syl"
+  ],
+  "slots": [
+   "ch",
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   471
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ( ch /\\ ps ) ) -> -. ( ch /\\ ( ph -> ps ) ) )",
+  "proof": [
+   "wch",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wph",
+   "wch",
+   "wps",
+   "wa",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "pm5.31r",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   472
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) /\\ ch ) -> ( -. ph <-> -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "simpl",
+   "notbid"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   473
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph <-> -. ps ) -> ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wb",
+   "wph",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wb",
+   "id",
+   "con4bid"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   474
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( ( -. ph <-> -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wb",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "notbi",
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wb",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   475
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ -. ps ) -> ( -. ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "pm4.54",
+   "biimpri"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   477
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph /\\ ps ) -> ( -. ( ph \\/ -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "pm4.54",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   478
+  ]
+ },
+ {
+  "statement": "|- ( -. -. ( ph \\/ -. ps ) -> -. ( -. ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "notnotr",
+   "wph",
+   "wps",
+   "pm4.55",
+   "sylibr"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   480
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> ( ( -. ph \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.47",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   481
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph \\/ ps ) /\\ ch ) -> ( -. ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm2.47",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   482
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph \\/ ps ) -> -. -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "pm2.47",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   483
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( ph <-> ( ps /\\ ph ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wph",
+   "wa",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm4.71r",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   487
+  ]
+ },
+ {
+  "statement": "|- ( ( ps -> ch ) -> ( ( ( ph \\/ ps ) -> ( ph \\/ ch ) ) \\/ ch ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wch",
+   "wo",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "orim2",
+   "orcd"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   489
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph \\/ ps ) -> ( ph \\/ ch ) ) -> -. ( ps -> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wch",
+   "wo",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.76",
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "pm2.46",
+   "nsyl5"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   490
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ps -> ch ) /\\ ch ) -> ( ( ph \\/ ps ) -> ( ph \\/ ch ) ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wo",
+   "wps",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "animorr",
+   "a1d"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   491
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> ( ( ph <-> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "norbi",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   493
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph \\/ ps ) /\\ ch ) -> ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "norbi",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   495
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph <-> ps ) -> -. -. ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "norbi",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   496
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ( ph -> ps ) ) -> ( ps \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wps",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.35",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   498
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ( ph -> ps ) ) /\\ ch ) -> ps )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wps",
+   "wch",
+   "wps",
+   "wph",
+   "wps",
+   "pm3.35",
+   "wps",
+   "wch",
+   "simpl",
+   "sylan"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   499
+  ]
+ },
+ {
+  "statement": "|- ( -. ps -> -. ( ph /\\ ( ph -> ps ) ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wps",
+   "wph",
+   "wps",
+   "pm3.35",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   500
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph -> ch ) -> -. -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.5g",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   501
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> ( ( -. ph -> ch ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wn",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.5g",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   503
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph -> ps ) /\\ ch ) -> ( -. ph -> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wph",
+   "wn",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wph",
+   "wn",
+   "ax1w",
+   "imp"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   504
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ps ) -> ( ph <-> ps ) ) -> ( ( ph <-> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "wb",
+   "wi",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "oibabs",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   506
+  ]
+ },
+ {
+  "statement": "|- ( ( ps -> ch ) -> ( ( ( ph /\\ ps ) -> ch ) \\/ ch ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm3.42",
+   "orcd"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   509
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph /\\ ps ) -> ch ) -> -. ( ps -> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "wch",
+   "pm3.31",
+   "wph",
+   "wps",
+   "wch",
+   "wi",
+   "conax1",
+   "nsyl5"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   510
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ps -> ch ) /\\ ch ) -> ( ( ph /\\ ps ) -> ch ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wps",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wa",
+   "ax1w",
+   "imp"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   511
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ -. ps ) -> -. ( -. ph -> -. ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "wn",
+   "pm2.54",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   512
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph -> -. ps ) -> ( ( ph \\/ -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "wn",
+   "pm2.54",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   513
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ph -> -. ps ) /\\ ch ) -> ( ph \\/ -. ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "wn",
+   "pm2.54",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wch",
+   "simpl",
+   "sylan"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   514
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ps ) /\\ ch ) -> ( ps <-> ph ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "simpl",
+   "bicomd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   515
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ps ) -> ( ( ps <-> ph ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wps",
+   "wph",
+   "wb",
+   "wps",
+   "wph",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "bicom1",
+   "wps",
+   "wph",
+   "wb",
+   "wch",
+   "orc",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   516
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps <-> ph ) -> -. ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wps",
+   "wph",
+   "wb",
+   "wph",
+   "wps",
+   "bicom1",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   517
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ph -> ps ) -> ( ( ph \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.54",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   518
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ph -> ps ) /\\ ch ) -> ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "orrd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   519
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> -. ( -. ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "pm2.54",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   520
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ch ) -> -. ( ( ps -> ch ) /\\ ( ph -> ps ) ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wph",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "pm3.34",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   521
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ps -> ch ) /\\ ( ph -> ps ) ) -> ( ( ph -> ch ) \\/ ch ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wph",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm3.34",
+   "orcd"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   522
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ps -> ch ) /\\ ( ph -> ps ) ) /\\ ch ) -> ( ph -> ch ) )",
+  "proof": [
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wch",
+   "wa",
+   "wph",
+   "wch",
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wch",
+   "wph",
+   "simplr",
+   "ex"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   524
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> ( ps <-> ch ) ) -> ( ( ps <-> ( ch <-> ph ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wb",
+   "wb",
+   "wps",
+   "wch",
+   "wph",
+   "wb",
+   "wb",
+   "wps",
+   "wch",
+   "wph",
+   "wb",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "birot",
+   "wps",
+   "wch",
+   "wph",
+   "wb",
+   "wb",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   525
+  ]
+ },
+ {
+  "statement": "|- ( ( ps <-> ( ch <-> ph ) ) -> ( ph <-> ( ps <-> ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wb",
+   "wb",
+   "wps",
+   "wch",
+   "wph",
+   "wb",
+   "wb",
+   "wph",
+   "wps",
+   "wch",
+   "birot",
+   "biimpri"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   526
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph <-> ( ps <-> ch ) ) /\\ ch ) -> ( ps <-> ( ch <-> ph ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wb",
+   "wb",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wch",
+   "wb",
+   "wb",
+   "wps",
+   "wch",
+   "wph",
+   "wb",
+   "wb",
+   "wph",
+   "wps",
+   "wch",
+   "wb",
+   "wb",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "birot",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   527
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( ( -. ph -> ps ) -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm2.61",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   529
+  ]
+ },
+ {
+  "statement": "|- ( ( ( -. ph -> ps ) -> ps ) -> ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wps",
+   "pm2.24",
+   "imim1i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   530
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( -. ph -> ps ) -> ps ) -> -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "pm2.61",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   531
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ps ) -> ( ( ( -. ph -> ps ) -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.61",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   532
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> ( ( ps -> ch ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wps",
+   "wch",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.521g",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   533
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> ch ) -> -. -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.521g",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   534
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph -> ps ) /\\ ch ) -> ( ps -> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wps",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wps",
+   "ax1w",
+   "imp"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   535
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> ( ps /\\ ph ) ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wps",
+   "wph",
+   "wa",
+   "wi",
+   "wph",
+   "wps",
+   "pm3.21",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   537
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ps -> ( ps /\\ ph ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wps",
+   "wph",
+   "wa",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.21",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   539
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( ps -> ( ps /\\ ph ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wps",
+   "wph",
+   "wa",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.21",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   540
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( -. ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.24",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   542
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( -. ph -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.24",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   543
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ps ) -> ch ) -> ( ( ( ps /\\ ph ) -> ch ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wps",
+   "wph",
+   "wa",
+   "wch",
+   "wi",
+   "wps",
+   "wph",
+   "wa",
+   "wch",
+   "wi",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "ancomst",
+   "wps",
+   "wph",
+   "wa",
+   "wch",
+   "wi",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   544
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ps /\\ ph ) -> ch ) -> ( ( ph /\\ ps ) -> ch ) )",
+  "proof": [
+   "wps",
+   "wph",
+   "wa",
+   "wch",
+   "wi",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wps",
+   "wph",
+   "wch",
+   "ancomst",
+   "biimpi"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   545
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph /\\ ps ) -> ch ) /\\ ch ) -> ( ( ps /\\ ph ) -> ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wch",
+   "wa",
+   "wps",
+   "wph",
+   "wa",
+   "wch",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wi",
+   "wch",
+   "wps",
+   "wph",
+   "wa",
+   "simplr",
+   "ex"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   547
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ps ) -> -. ( ( ph -> ps ) -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "pm2.68",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   548
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) -> ps ) -> ( ( ph \\/ ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "pm2.68",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   549
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ( ph -> ps ) -> ps ) /\\ ch ) -> ( ph \\/ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wo",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm2.68",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   550
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( ph -> ( ps <-> ph ) ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wps",
+   "wps",
+   "wph",
+   "wb",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wps",
+   "wph",
+   "pm5.1im",
+   "syli"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   553
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph /\\ ps ) -> -. ( ph /\\ ( ph /\\ ps ) ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wa",
+   "wa",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wph",
+   "wps",
+   "wa",
+   "simpr",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   555
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ps ) -> ( ph /\\ ( ph /\\ ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "simpl",
+   "wph",
+   "wps",
+   "wa",
+   "id",
+   "jca"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   556
+  ]
+ },
+ {
+  "statement": "|- ( -. ps -> ( ( ( ph <-> ps ) <-> -. ph ) \\/ ch ) )",
+  "proof": [
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wn",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "bibif",
+   "orcd"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   557
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ph <-> ps ) <-> -. ph ) -> -. -. ps )",
+  "proof": [
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wn",
+   "wb",
+   "wph",
+   "wps",
+   "bibif",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   558
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ps /\\ ch ) -> ( ( ph <-> ps ) <-> -. ph ) )",
+  "proof": [
+   "wps",
+   "wn",
+   "wch",
+   "wa",
+   "wps",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wn",
+   "wb",
+   "wps",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "bibif",
+   "syl"
+  ],
+  "slots": [
+   "ps",
+   "ch",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   560
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph <-> -. ps ) -> -. -. ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "pm5.18",
+   "wph",
+   "wps",
+   "wb",
+   "notnot",
+   "sylbir"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   561
+  ]
+ },
+ {
+  "statement": "|- ( ( ph <-> -. ps ) -> -. ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wph",
+   "wps",
+   "xor3",
+   "biimpri"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   562
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph <-> ps ) /\\ ch ) -> ( ph <-> -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "xor3",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   563
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph <-> ps ) -> ( ( ph <-> -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "xor3",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   564
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ps ) /\\ ch ) -> ( ph /\\ ( ph -> ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "abai",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   566
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ( ph -> ps ) ) -> ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "wa",
+   "wph",
+   "wps",
+   "wph",
+   "wph",
+   "wps",
+   "wi",
+   "simpl",
+   "wph",
+   "wps",
+   "pm3.35",
+   "jca"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   568
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ps ) -> ( ( ( ps -> ph ) -> ( ph <-> ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wb",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "impbi",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   569
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ( ps -> ph ) -> ( ph <-> ps ) ) -> -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wb",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wps",
+   "impbi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "id",
+   "nsyl5"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   571
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph -> ps ) /\\ ch ) -> ( ( ps -> ph ) -> ( ph <-> ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wi",
+   "wps",
+   "wph",
+   "wi",
+   "wph",
+   "wps",
+   "wb",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "impbi",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   572
+  ]
+ },
+ {
+  "statement": "|- ( ( ps /\\ ( ph /\\ ch ) ) -> ( ph /\\ ( ps /\\ ch ) ) )",
+  "proof": [
+   "wps",
+   "wph",
+   "wch",
+   "wa",
+   "wa",
+   "wph",
+   "wps",
+   "wch",
+   "wa",
+   "wa",
+   "wps",
+   "wph",
+   "wch",
+   "an12",
+   "biimpi"
+  ],
+  "slots": [
+   "ps",
+   "ph",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   573
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> ( ( ps /\\ ( ph /\\ ch ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wps",
+   "wph",
+   "wch",
+   "wa",
+   "wa",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "wa",
+   "wch",
+   "wps",
+   "wph",
+   "wch",
+   "wa",
+   "wa",
+   "animorr",
+   "anasss"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   574
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ( ps /\\ ps ) ) -> ( ( ph -> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wps",
+   "wa",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "anidmdbi",
+   "wph",
+   "wps",
+   "wi",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   577
+  ]
+ },
+ {
+  "statement": "|- ( ( ph -> ps ) -> ( ph -> ( ps /\\ ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wps",
+   "wa",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "id",
+   "wph",
+   "wps",
+   "wps",
+   "pm3.43i",
+   "mpd"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   580
+  ]
+ },
+ {
+  "statement": "|- ( -. ( -. ph /\\ ps ) -> ( ( ph \\/ -. ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wch",
+   "wo",
+   "wph",
+   "wps",
+   "pm4.55",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wch",
+   "orc",
+   "sylbi"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   581
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ -. ps ) -> -. -. ( -. ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wn",
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "pm4.54",
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "notnot",
+   "sylbir"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   582
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ -. ps ) -> -. ( -. ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wps",
+   "pm4.55",
+   "biimpri"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   583
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( -. ph /\\ ps ) /\\ ch ) -> ( ph \\/ -. ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wn",
+   "wch",
+   "wa",
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wn",
+   "wph",
+   "wps",
+   "wn",
+   "wo",
+   "wph",
+   "wn",
+   "wps",
+   "wa",
+   "wn",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "pm4.55",
+   "sylib"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   584
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph <-> ps ) -> -. ( ph /\\ ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "pm5.1",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   585
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph /\\ ps ) /\\ ch ) -> ( ph <-> ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "pm5.1",
+   "adantr"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   587
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ps ) -> ( ( ph <-> ps ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wph",
+   "wps",
+   "wb",
+   "wch",
+   "wph",
+   "wps",
+   "pm5.1",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   588
+  ]
+ },
+ {
+  "statement": "|- ( ph -> ( ( ps -> ( ph /\\ ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wa",
+   "wi",
+   "wch",
+   "wph",
+   "wps",
+   "pm3.2",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   589
+  ]
+ },
+ {
+  "statement": "|- ( ( ph /\\ ch ) -> ( ps -> ( ph /\\ ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wch",
+   "wps",
+   "wph",
+   "wps",
+   "ax-1",
+   "wch",
+   "wps",
+   "idd",
+   "anim12ii"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   590
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ps -> ( ph /\\ ps ) ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wph",
+   "wps",
+   "wa",
+   "wi",
+   "wph",
+   "wps",
+   "pm3.2",
+   "con3i"
+  ],
+  "slots": [
+   "ps",
+   "ph"
+  ],
+  "source": [
+   "generated",
+   591
+  ]
+ },
+ {
+  "statement": "|- ( -. ph -> -. -. ( ph -> ps ) )",
+  "proof": [
+   "wph",
+   "wn",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wn",
+   "wph",
+   "wps",
+   "pm2.21",
+   "wph",
+   "wps",
+   "wi",
+   "notnot",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   593
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph -> ps ) -> ( ph \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wph",
+   "wch",
+   "wph",
+   "wps",
+   "simplim",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   594
+  ]
+ },
+ {
+  "statement": "|- ( ( -. ( ph -> ps ) /\\ ch ) -> ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wn",
+   "wch",
+   "wph",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.521g2",
+   "imp"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   596
+  ]
+ },
+ {
+  "statement": "|- ( -. ( ph \\/ ( ch \\/ ps ) ) -> -. ( ph \\/ ( ps \\/ ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wph",
+   "wch",
+   "wps",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.3",
+   "con3i"
+  ],
+  "slots": [
+   "ph",
+   "ch",
+   "ps"
+  ],
+  "source": [
+   "generated",
+   597
+  ]
+ },
+ {
+  "statement": "|- ( ( ( ph \\/ ( ps \\/ ch ) ) /\\ ch ) -> ( ph \\/ ( ch \\/ ps ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wch",
+   "wa",
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wph",
+   "wch",
+   "wps",
+   "wo",
+   "wo",
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wch",
+   "simpl",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.3",
+   "syl"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   598
+  ]
+ },
+ {
+  "statement": "|- ( ( ph \\/ ( ps \\/ ch ) ) -> ( ( ph \\/ ( ch \\/ ps ) ) \\/ ch ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wch",
+   "wo",
+   "wo",
+   "wph",
+   "wch",
+   "wps",
+   "wo",
+   "wo",
+   "wch",
+   "wph",
+   "wps",
+   "wch",
+   "pm2.3",
+   "orcd"
+  ],
+  "slots": [
+   "ph",
+   "ps",
+   "ch"
+  ],
+  "source": [
+   "generated",
+   599
+  ]
+ }
+]

@@ -1,0 +1,210 @@
+[
+ {
+  "methods": [],
+  "tries": 0,
+  "statement": "|- ( -. ( ph <-> ps ) -> ( ph <-> -. ps ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wb",
+   "wph",
+   "wps",
+   "wn",
+   "wb",
+   "wn",
+   "wph",
+   "wps",
+   "pm5.18",
+   "biimpri",
+   "con1i"
+  ],
+  "expanded": 1,
+  "edges": 1,
+  "old": 1,
+  "fired": 1,
+  "origin": [
+   "transfer",
+   "biimpi",
+   [
+    82,
+    205
+   ],
+   "xor3"
+  ],
+  "id": 308,
+  "value": 13
+ },
+ {
+  "methods": [
+   439
+  ],
+  "tries": 3,
+  "statement": "|- ( ( ( ph -> ps ) /\\ ( -. ph -> ps ) ) -> ps )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wps",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wa",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "pm2.61",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wn",
+   "wps",
+   "wi",
+   "wps",
+   "pm3.31",
+   "ax-mp"
+  ],
+  "expanded": 1,
+  "edges": 3,
+  "macro": 3,
+  "fired": 1,
+  "origin": [
+   "transfer",
+   "imp",
+   [
+    7,
+    8
+   ],
+   "pm2.61"
+  ],
+  "id": 371,
+  "value": 13
+ },
+ {
+  "methods": [
+   439
+  ],
+  "tries": 3,
+  "statement": "|- ( ( ( ph -> ps ) /\\ ( ph -> -. ps ) ) -> -. ph )",
+  "proof": [
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wn",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wa",
+   "wph",
+   "wn",
+   "wi",
+   "wph",
+   "wps",
+   "pm2.65",
+   "wph",
+   "wps",
+   "wi",
+   "wph",
+   "wps",
+   "wn",
+   "wi",
+   "wph",
+   "wn",
+   "pm3.31",
+   "ax-mp"
+  ],
+  "expanded": 1,
+  "edges": 3,
+  "macro": 3,
+  "fired": 1,
+  "origin": [
+   "transfer",
+   "imp",
+   [
+    7,
+    8
+   ],
+   "pm2.65"
+  ],
+  "id": 393,
+  "value": 13
+ },
+ {
+  "methods": [
+   438
+  ],
+  "tries": 3,
+  "statement": "|- ( ph -> ( ps -> ( ps \\/ ch ) ) )",
+  "proof": [
+   "wph",
+   "wps",
+   "wa",
+   "wps",
+   "wch",
+   "wo",
+   "wi",
+   "wph",
+   "wps",
+   "wps",
+   "wch",
+   "wo",
+   "wi",
+   "wi",
+   "wph",
+   "wps",
+   "wch",
+   "animorrl",
+   "wph",
+   "wps",
+   "wps",
+   "wch",
+   "wo",
+   "pm3.3",
+   "ax-mp"
+  ],
+  "expanded": 1,
+  "edges": 3,
+  "macro": 3,
+  "fired": 1,
+  "origin": [
+   "transfer",
+   "ex",
+   [
+    3,
+    5
+   ],
+   "animorrl"
+  ],
+  "id": 304,
+  "value": 1
+ }
+]

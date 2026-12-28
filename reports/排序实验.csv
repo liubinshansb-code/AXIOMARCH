@@ -1,0 +1,37 @@
+﻿方案,模型,通过,展开,新增,回退,新增题号,回退题号
+原始网络,714_local,145,1546,6,8,simp11 simp12 simp2r1 axc7 norcom rblem2,xorneg1 nornot truan hadcomb in31 inss truxortru merco1lem5
+原始网络,714_frozen,146,1527,7,8,simp11 simp12 simp2r1 19.23t axc7 norcom rblem2,xorneg1 nornot truan hadcomb in31 inss truxortru merco1lem5
+原始网络,714_mlp,145,1523,6,8,simp11 simp12 simp2r1 axc7 norcom rblem2,xorneg1 nornot truan in31 inss xorneg truxortru merco1lem5
+原始网络,715_local,146,1508,7,8,simp11 simp12 simp2r1 19.23t axc7 norcom rblem2,xorneg1 nornot truan hadcomb in31 inss truxortru merco1lem5
+原始网络,715_frozen,153,1448,12,6,simp11 simp12 simp2r1 simp3l2 simp3r2 19.23t axc7 simp1r2 simp2l2 simp232 norcom rblem2,nornot truan in31 inss truxortru merco1lem5
+原始网络,715_mlp,147,1494,7,7,simp11 simp12 simp2r1 19.23t axc7 norcom rblem2,cadtru nornot truan in31 inss truxortru merco1lem5
+原始网络,716_local,145,1536,6,8,simp11 simp12 simp2r1 axc7 norcom rblem2,xorneg1 nornot truan hadcomb in31 inss truxortru merco1lem5
+原始网络,716_frozen,147,1523,8,8,simp11 simp12 simp2r1 rblem5 19.23t axc7 norcom rblem2,xorneg1 nornot truan hadcomb in31 inss truxortru merco1lem5
+原始网络,716_mlp,149,1509,8,6,simp11 simp12 simp2r1 rblem5 19.23t axc7 norcom rblem2,nornot truan in31 inss truxortru merco1lem5
+小幅调整,714_local,149,1486,3,1,sp axc7 sbceq2a,truxortru
+小幅调整,714_frozen,148,1488,3,2,sp axc7 sbceq2a,nornot truxortru
+小幅调整,714_mlp,149,1488,3,1,sp axc7 sbceq2a,truxortru
+小幅调整,715_local,149,1486,3,1,sp axc7 sbceq2a,truxortru
+小幅调整,715_frozen,151,1467,5,1,simp11 simp2r1 sp axc7 sbceq2a,truxortru
+小幅调整,715_mlp,149,1486,3,1,sp axc7 sbceq2a,truxortru
+小幅调整,716_local,148,1488,3,2,sp axc7 sbceq2a,nornot truxortru
+小幅调整,716_frozen,148,1493,3,2,sp axc7 sbceq2a,nornot truxortru
+小幅调整,716_mlp,148,1492,3,2,sp axc7 sbceq2a,nornot truxortru
+同批比较,714_local,149,1489,2,0,ax13dgen3 rblem2,
+同批比较,714_frozen,149,1490,2,0,ax13dgen3 rblem2,
+同批比较,714_mlp,150,1494,3,0,ax13dgen3 axc7 rblem2,
+同批比较,715_local,148,1492,1,0,ax13dgen3,
+同批比较,715_frozen,148,1498,1,0,ax13dgen3,
+同批比较,715_mlp,149,1497,2,0,ax13dgen3 rblem2,
+同批比较,716_local,150,1494,3,0,sp ax13dgen3 rblem2,
+同批比较,716_frozen,149,1494,2,0,ax13dgen3 rblem2,
+同批比较,716_mlp,149,1493,2,0,ax13dgen3 rblem2,
+低学习率,714_local,146,1520,7,8,simp11 simp12 simp2r1 sp sb2 axc7 rblem2,3anidm xorneg1 nornot hadcomb in31 inss truxortru merco1lem5
+低学习率,714_frozen,146,1509,7,8,simp11 simp12 simp2r1 sp sb2 axc7 rblem2,3anidm xorneg1 nornot hadcomb in31 inss truxortru merco1lem5
+低学习率,714_mlp,147,1512,8,8,simp11 simp12 simp2r1 sp sb2 axc7 neirr rblem2,3anidm xorneg1 nornot hadcomb in31 inss truxortru merco1lem5
+低学习率,715_local,148,1514,9,8,simp11 simp12 simp32 simp2r1 sp sb2 axc7 neirr rblem2,3anidm xorneg1 nornot hadcomb in31 inss truxortru merco1lem5
+低学习率,715_frozen,147,1503,8,8,simp11 simp12 simp2r1 sp 19.23t sb2 axc7 rblem2,3anidm xorneg1 nornot hadcomb in31 inss truxortru merco1lem5
+低学习率,715_mlp,147,1511,8,8,simp11 simp12 simp2r1 sp sb2 axc7 neirr rblem2,3anidm xorneg1 nornot hadcomb in31 inss truxortru merco1lem5
+低学习率,716_local,148,1515,9,8,simp11 simp12 simp32 simp2r1 sp sb2 axc7 neirr rblem2,3anidm xorneg1 nornot hadcomb in31 inss truxortru merco1lem5
+低学习率,716_frozen,147,1511,8,8,simp11 simp12 simp2r1 sp sb2 axc7 neirr rblem2,3anidm xorneg1 nornot hadcomb in31 inss truxortru merco1lem5
+低学习率,716_mlp,148,1499,9,8,simp11 simp12 simp2r1 sp 19.23t sb2 axc7 neirr rblem2,3anidm xorneg1 nornot hadcomb in31 inss truxortru merco1lem5
